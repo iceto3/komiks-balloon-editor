@@ -3653,16 +3653,16 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Спасител",
                 "text": "Хванете въжето!\nКолко сте на сала?",
                 "box": [
-                  250.0,
-                  25.0,
-                  728.1,
-                  177.3
+                  250,
+                  25,
+                  683,
+                  144.6
                 ],
                 "tail": [
                   402.7,
                   199.2
                 ],
-                "fontSize": 50,
+                "fontSize": 42,
                 "kind": "normal",
                 "hasTail": true
               },
@@ -3671,16 +3671,16 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Васил",
                 "text": "Двама. Яхтата\nе на дъното.",
                 "box": [
-                  780.0,
-                  50.0,
-                  1162.4,
-                  202.3
+                  780,
+                  50,
+                  1101.1,
+                  174.3
                 ],
                 "tail": [
                   877.2,
                   243.6
                 ],
-                "fontSize": 50,
+                "fontSize": 38,
                 "kind": "normal",
                 "hasTail": true
               }
@@ -3689,18 +3689,18 @@ window.EDITOR_DEFAULTS = {
               {
                 "id": "s1",
                 "speaker": "Спасител",
-                "text": "Сигналът ви от залез\nго имахме.",
+                "text": "Получихме сигнала по залез.",
                 "box": [
-                  20.0,
-                  10.0,
-                  549.5,
-                  162.3
+                  20,
+                  10,
+                  399.6,
+                  119.6
                 ],
                 "tail": [
                   369.9,
                   205.7
                 ],
-                "fontSize": 50,
+                "fontSize": 38,
                 "kind": "normal",
                 "hasTail": true,
                 "join": "s2"
@@ -3710,13 +3710,13 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Спасител",
                 "text": "После канала го\nзапуши някакъв певец.",
                 "box": [
-                  620.0,
-                  10.0,
-                  1203.8,
-                  162.3
+                  620,
+                  10,
+                  1032.6,
+                  131.9
                 ],
                 "tail": null,
-                "fontSize": 50,
+                "fontSize": 38,
                 "kind": "normal",
                 "hasTail": false,
                 "join": "s1"
@@ -3726,16 +3726,16 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Васил",
                 "text": "Само да го хвана\nтоя певец.",
                 "box": [
-                  640.0,
-                  168.0,
-                  1080.6,
-                  320.3
+                  707.4,
+                  166.9,
+                  1041.1,
+                  269.3
                 ],
                 "tail": [
-                  672.2,
-                  316.5
+                  727.5,
+                  323.9
                 ],
-                "fontSize": 50,
+                "fontSize": 40,
                 "kind": "normal",
                 "hasTail": true
               }
@@ -3746,16 +3746,16 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Филип",
                 "text": "Василе, виж кой\nе при буса.",
                 "box": [
-                  565.0,
-                  0.0,
-                  990.7,
-                  152.3
+                  600.5,
+                  12.2,
+                  867.1,
+                  124.4
                 ],
                 "tail": [
-                  644.4,
-                  147.7
+                  691.5,
+                  171.6
                 ],
-                "fontSize": 50,
+                "fontSize": 36,
                 "kind": "normal",
                 "hasTail": true,
                 "join": "f2"
@@ -3766,12 +3766,12 @@ window.EDITOR_DEFAULTS = {
                 "text": "Оня от\nджета във\nВарна!",
                 "box": [
                   973.7,
-                  30.0,
-                  1272.0,
-                  238.5
+                  30,
+                  1169,
+                  212
                 ],
                 "tail": null,
-                "fontSize": 50,
+                "fontSize": 36,
                 "kind": "normal",
                 "hasTail": false,
                 "join": "f1"
@@ -3781,16 +3781,16 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Васил",
                 "text": "Той ли пя\nна канала?",
                 "box": [
-                  100.0,
-                  40.0,
-                  402.0,
-                  192.3
+                  28.9,
+                  406.6,
+                  330.9,
+                  558.9
                 ],
                 "tail": [
-                  423.8,
-                  157.5
+                  374.7,
+                  313.3
                 ],
-                "fontSize": 50,
+                "fontSize": 32,
                 "kind": "normal",
                 "hasTail": true
               }
@@ -3801,16 +3801,16 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Полицай",
                 "text": "Пак ти.\nСлушай внимателно.",
                 "box": [
-                  230.0,
-                  40.0,
-                  753.9,
-                  192.3
+                  230,
+                  40,
+                  586.9,
+                  155.2
                 ],
                 "tail": [
                   482.5,
                   214.3
                 ],
-                "fontSize": 50,
+                "fontSize": 40,
                 "kind": "normal",
                 "hasTail": true
               },
@@ -3819,16 +3819,16 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Пияният",
                 "text": "Ама аз само\nпеех…",
                 "box": [
-                  800.0,
-                  300.0,
-                  1134.9,
-                  452.3
+                  822.3,
+                  305.3,
+                  1081.4,
+                  434.8
                 ],
                 "tail": [
-                  794.8,
-                  342.9
+                  775.3,
+                  335.6
                 ],
-                "fontSize": 50,
+                "fontSize": 40,
                 "kind": "normal",
                 "hasTail": true
               }
@@ -3839,16 +3839,16 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Полицай",
                 "text": "Правилата за радиообмена\nне ги спази — глоба\nот 500 до 5 000 лева.",
                 "box": [
-                  10.0,
-                  5.0,
-                  677.7,
-                  213.5
+                  28.6,
+                  22.5,
+                  558.3,
+                  175.4
                 ],
                 "tail": [
-                  503.9,
-                  236.3
+                  522.5,
+                  253.8
                 ],
-                "fontSize": 50,
+                "fontSize": 38,
                 "kind": "normal",
                 "hasTail": true,
                 "join": "c2"
@@ -3858,13 +3858,13 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Полицай",
                 "text": "Пял си, докато\nхора потъваха.",
                 "box": [
-                  10.0,
-                  225.0,
-                  405.1,
-                  377.3
+                  10,
+                  225,
+                  320.1,
+                  336.7
                 ],
                 "tail": null,
-                "fontSize": 50,
+                "fontSize": 40,
                 "kind": "normal",
                 "hasTail": false,
                 "join": "c1"
@@ -3874,16 +3874,16 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Пияният",
                 "text": "Ама песента\nбеше хубава…",
                 "box": [
-                  880.0,
-                  300.0,
-                  1253.4,
-                  452.3
+                  907.6,
+                  305.3,
+                  1176.4,
+                  408.3
                 ],
                 "tail": [
-                  862.3,
-                  353.1
+                  854.9,
+                  349.9
                 ],
-                "fontSize": 50,
+                "fontSize": 38,
                 "kind": "normal",
                 "hasTail": true
               }
@@ -3892,18 +3892,18 @@ window.EDITOR_DEFAULTS = {
               {
                 "id": "c1",
                 "speaker": "Полицай",
-                "text": "Капитанът на пристанището\nти нареди да освободиш\nканала.",
+                "text": "Бреговата охрана ти нареди да освободиш\nканала.",
                 "box": [
-                  10.0,
-                  5.0,
-                  701.5,
-                  213.5
+                  34.9,
+                  35.2,
+                  445.8,
+                  201.9
                 ],
                 "tail": [
-                  382.3,
-                  265.5
+                  369.9,
+                  350.5
                 ],
-                "fontSize": 50,
+                "fontSize": 36,
                 "kind": "normal",
                 "hasTail": true,
                 "join": "c2"
@@ -3913,34 +3913,16 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Полицай",
                 "text": "Не го изпълни —\nоще от 10 до\n250 лева.",
                 "box": [
-                  660.0,
-                  5.0,
-                  1081.9,
-                  213.5
+                  543.3,
+                  75.6,
+                  823,
+                  265.6
                 ],
                 "tail": null,
-                "fontSize": 50,
+                "fontSize": 38,
                 "kind": "normal",
                 "hasTail": false,
                 "join": "c1"
-              },
-              {
-                "id": "p",
-                "speaker": "Пияният",
-                "text": "Сметката\nе за мен, а?",
-                "box": [
-                  250.0,
-                  215.0,
-                  569.7,
-                  367.3
-                ],
-                "tail": [
-                  556.9,
-                  375.9
-                ],
-                "fontSize": 50,
-                "kind": "normal",
-                "hasTail": true
               }
             ],
             "k07": [
@@ -3949,16 +3931,16 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Филип",
                 "text": "Пак на буса.\nТоя прави традиция.",
                 "box": [
-                  130.0,
-                  0.0,
-                  648.9,
-                  152.3
+                  134.8,
+                  20.7,
+                  515.3,
+                  126
                 ],
                 "tail": [
-                  510.5,
-                  153.9
+                  468.6,
+                  185.4
                 ],
-                "fontSize": 50,
+                "fontSize": 36,
                 "kind": "normal",
                 "hasTail": true
               },
@@ -3967,16 +3949,16 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Васил",
                 "text": "Мен ме\nинтересуват\nсамо топъл чай\nи нова яхта.",
                 "box": [
-                  866.2,
-                  5.0,
-                  1272.0,
-                  269.6
+                  948.8,
+                  17.7,
+                  1270.4,
+                  243.3
                 ],
                 "tail": [
-                  853.2,
-                  171.3
+                  881.9,
+                  172.7
                 ],
-                "fontSize": 50,
+                "fontSize": 36,
                 "kind": "normal",
                 "hasTail": true
               }
