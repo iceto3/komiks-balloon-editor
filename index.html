@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Балончета">
+  <meta name="theme-color" content="#121417">
+  <title>Редактор за балончета — История 3, Сцена 1</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="top">
+      <div class="row">
+        <div class="title">
+          <h1>Балончета</h1>
+          <span class="sub">История 3, Сцена 1</span>
+        </div>
+        <div class="nav">
+          <button class="icon" id="btnPrev" type="button" aria-label="Предишен кадър">‹</button>
+          <div class="num" id="panelLabel">Кадър 1 от 12</div>
+          <button class="icon" id="btnNext" type="button" aria-label="Следващ кадър">›</button>
+        </div>
+      </div>
+      <div class="row actions">
+        <button id="btnAdd" type="button">Нов балон</button>
+        <button id="btnDelete" class="danger" type="button" disabled>Изтрий</button>
+        <select id="kindSelect" disabled aria-label="Вид на балона">
+          <option value="normal">Обикновен</option>
+          <option value="radio">Радио</option>
+          <option value="none">Без опашка</option>
+        </select>
+        <button id="btnText" type="button" disabled>Текст</button>
+        <button id="btnPng" class="primary" type="button">Свали PNG</button>
+        <button id="btnMore" class="only-narrow" type="button">Още</button>
+        <div class="more-actions" id="moreActions">
+          <button id="btnAll" type="button">Свали всички</button>
+          <button id="btnJson" type="button">Копирай позиции (JSON)</button>
+          <button id="btnReset" type="button">Върни началното</button>
+        </div>
+      </div>
+      <p class="hint">Плъзни балона, ъгъла за размера, оранжевата точка за опашката. Докосни двукратно за текст. Състоянието се пази в този браузър.</p>
+    </header>
+
+    <div class="stage-wrap" id="stageWrap">
+      <div id="stage">
+        <img class="panel" id="panelImg" alt="Кадър от комикса" width="1280" height="720">
+        <canvas id="overlay" width="1280" height="720"></canvas>
+        <div class="handles" id="handles"></div>
+      </div>
+    </div>
+
+    <div class="inspector" id="inspector">
+      <div>
+        <label for="textInput">Текст</label>
+        <textarea id="textInput" rows="3" autocomplete="off" autocorrect="on"></textarea>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="speakerInput">Говорещ</label>
+          <input id="speakerInput" type="text" autocomplete="off">
+        </div>
+        <button id="btnCloseEdit" type="button">Готово</button>
+      </div>
+    </div>
+
+    <nav class="thumbs" id="thumbs" aria-label="Кадри"></nav>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal" id="modal" role="dialog" aria-modal="true">
+    <div class="card">
+      <p id="modalText"></p>
+      <div class="row">
+        <button id="modalCancel" type="button">Откажи</button>
+        <button id="modalOk" class="primary" type="button">Да, върни</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
