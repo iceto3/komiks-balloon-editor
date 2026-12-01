@@ -814,6 +814,896 @@ window.EDITOR_DEFAULTS = {
               }
             ]
           }
+        },
+        {
+          "id": "sc2",
+          "number": 2,
+          "title": "Сцена 2",
+          "prefix": "ist3_sc2",
+          "panels": [
+            {
+              "id": "k01",
+              "number": 1,
+              "file": "ist3_sc2_k01.png",
+              "image": "panels/ist3_sc2/k01.webp",
+              "thumb": "thumbs/ist3_sc2/k01.jpg"
+            },
+            {
+              "id": "k02",
+              "number": 2,
+              "file": "ist3_sc2_k02.png",
+              "image": "panels/ist3_sc2/k02.webp",
+              "thumb": "thumbs/ist3_sc2/k02.jpg"
+            },
+            {
+              "id": "k03",
+              "number": 3,
+              "file": "ist3_sc2_k03.png",
+              "image": "panels/ist3_sc2/k03.webp",
+              "thumb": "thumbs/ist3_sc2/k03.jpg"
+            },
+            {
+              "id": "k04",
+              "number": 4,
+              "file": "ist3_sc2_k04.png",
+              "image": "panels/ist3_sc2/k04.webp",
+              "thumb": "thumbs/ist3_sc2/k04.jpg"
+            },
+            {
+              "id": "k05",
+              "number": 5,
+              "file": "ist3_sc2_k05.png",
+              "image": "panels/ist3_sc2/k05.webp",
+              "thumb": "thumbs/ist3_sc2/k05.jpg"
+            },
+            {
+              "id": "k06",
+              "number": 6,
+              "file": "ist3_sc2_k06.png",
+              "image": "panels/ist3_sc2/k06.webp",
+              "thumb": "thumbs/ist3_sc2/k06.jpg"
+            },
+            {
+              "id": "k07",
+              "number": 7,
+              "file": "ist3_sc2_k07.png",
+              "image": "panels/ist3_sc2/k07.webp",
+              "thumb": "thumbs/ist3_sc2/k07.jpg"
+            },
+            {
+              "id": "k08",
+              "number": 8,
+              "file": "ist3_sc2_k08.png",
+              "image": "panels/ist3_sc2/k08.webp",
+              "thumb": "thumbs/ist3_sc2/k08.jpg"
+            }
+          ],
+          "balloons": {
+            "k01": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Дай да излезем\nот териториалното\nморе, да не ни\nвъртят с\nпроверки.",
+                "box": [
+                  16.0,
+                  95.0,
+                  442.3,
+                  361.0
+                ],
+                "tail": [
+                  489.5,
+                  246.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "m1",
+                "speaker": "Марио",
+                "text": "Добре,\nтогава гледай\nна плотера\nкога ще минем,",
+                "box": [
+                  448.0,
+                  4.0,
+                  809.7,
+                  220.0
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "m2"
+              },
+              {
+                "id": "m2",
+                "speaker": "Марио",
+                "text": "кога ще се\nотдалечим на\nдванайсет мили\nот брега.",
+                "box": [
+                  817.7,
+                  4.0,
+                  1188.9,
+                  220.0
+                ],
+                "tail": [
+                  939.1,
+                  231.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "m1"
+              }
+            ],
+            "k02": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Десет…\nединайсет…\nдванайсет.",
+                "box": [
+                  16.0,
+                  8.0,
+                  300.6,
+                  174.0
+                ],
+                "tail": [
+                  338.5,
+                  168.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k03": [
+              {
+                "id": "m",
+                "speaker": "Марио",
+                "text": "Готово, вече сме\nдостатъчно далече.",
+                "box": [
+                  16.0,
+                  4.0,
+                  470.0,
+                  120.0
+                ],
+                "tail": [
+                  406.6,
+                  123.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Супер, вече не могат\nда ни спират\nза проверка.",
+                "box": [
+                  792.1,
+                  4.0,
+                  1264.0,
+                  170.0
+                ],
+                "tail": [
+                  874.1,
+                  177.8
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k04": [
+              {
+                "id": "r1",
+                "speaker": "Гранична полиция (радио)",
+                "text": "ЦЕЦА, тук\nгранична полиция.",
+                "box": [
+                  16.0,
+                  8.0,
+                  440.1,
+                  124.0
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": false,
+                "join": "r2"
+              },
+              {
+                "id": "r2",
+                "speaker": "Гранична полиция (радио)",
+                "text": "Пригответе се\nза проверка.",
+                "box": [
+                  16.0,
+                  132.0,
+                  345.5,
+                  248.0
+                ],
+                "tail": [
+                  193.5,
+                  302.5
+                ],
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": true,
+                "join": "r1"
+              },
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Какво?!?!\nНямат право\nда ни спират!",
+                "box": [
+                  846.6,
+                  8.0,
+                  1160.0,
+                  174.0
+                ],
+                "tail": [
+                  898.7,
+                  213.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k05": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Ама ние сме\nизвън\nтериториалното\nморе. С какво\nправо ни\nспирате?",
+                "box": [
+                  16.0,
+                  8.0,
+                  365.0,
+                  324.0
+                ],
+                "tail": [
+                  362.6,
+                  227.4
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "o1",
+                "speaker": "Офицерът",
+                "text": "Вие може да сте\nизвън териториалното\nморе, но сте в\nприлежащата зона,",
+                "box": [
+                  380.0,
+                  2.0,
+                  885.6,
+                  205.0
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "o2"
+              },
+              {
+                "id": "o2",
+                "speaker": "Офицерът",
+                "text": "която е\nмежду 12 и\n24 мили от\nбрега.",
+                "box": [
+                  891.6,
+                  2.0,
+                  1264.0,
+                  205.0
+                ],
+                "tail": [
+                  921.4,
+                  204.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "o1"
+              }
+            ],
+            "k06": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Е, и?\nКакво е това?",
+                "box": [
+                  16.0,
+                  8.0,
+                  339.4,
+                  124.0
+                ],
+                "tail": [
+                  309.2,
+                  151.5
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "o1",
+                "speaker": "Офицерът",
+                "text": "Република България\nосъществява контрол\nза предотвратяване",
+                "box": [
+                  370.0,
+                  8.0,
+                  867.7,
+                  174.0
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "o2"
+              },
+              {
+                "id": "o2",
+                "speaker": "Офицерът",
+                "text": "на\nнарушения\nна\nмитнически,\nфинансови,\nгранични и\nсанитарни\nразпоредби.",
+                "box": [
+                  1000.0,
+                  8.0,
+                  1264.0,
+                  424.0
+                ],
+                "tail": [
+                  998.3,
+                  215.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "o1"
+              }
+            ],
+            "k07": [
+              {
+                "id": "o",
+                "speaker": "Офицерът",
+                "text": "Документите и нещо\nза деклариране\nимате ли?",
+                "box": [
+                  790.4,
+                  4.0,
+                  1264.0,
+                  170.0
+                ],
+                "tail": [
+                  859.9,
+                  195.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "m",
+                "speaker": "Марио",
+                "text": "На борда са\nдокументите.\nЗаповядайте!",
+                "box": [
+                  16.0,
+                  118.0,
+                  337.9,
+                  284.0
+                ],
+                "tail": [
+                  387.0,
+                  231.6
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k08": [
+              {
+                "id": "o1",
+                "speaker": "Офицерът",
+                "text": "Може да продължите,\nизрядни сте.",
+                "box": [
+                  16.0,
+                  8.0,
+                  519.5,
+                  124.0
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "o2"
+              },
+              {
+                "id": "o2",
+                "speaker": "Офицерът",
+                "text": "За тая кофичка от\nкисело мляко ей там\nще си затворя очите.",
+                "box": [
+                  16.0,
+                  132.0,
+                  495.5,
+                  298.0
+                ],
+                "tail": [
+                  251.3,
+                  326.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "o1"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sc3",
+          "number": 3,
+          "title": "Сцена 3",
+          "prefix": "ist3_sc3",
+          "panels": [
+            {
+              "id": "k01",
+              "number": 1,
+              "file": "ist3_sc3_k01.png",
+              "image": "panels/ist3_sc3/k01.webp",
+              "thumb": "thumbs/ist3_sc3/k01.jpg"
+            },
+            {
+              "id": "k02",
+              "number": 2,
+              "file": "ist3_sc3_k02.png",
+              "image": "panels/ist3_sc3/k02.webp",
+              "thumb": "thumbs/ist3_sc3/k02.jpg"
+            },
+            {
+              "id": "k03",
+              "number": 3,
+              "file": "ist3_sc3_k03.png",
+              "image": "panels/ist3_sc3/k03.webp",
+              "thumb": "thumbs/ist3_sc3/k03.jpg"
+            },
+            {
+              "id": "k04",
+              "number": 4,
+              "file": "ist3_sc3_k04.png",
+              "image": "panels/ist3_sc3/k04.webp",
+              "thumb": "thumbs/ist3_sc3/k04.jpg"
+            },
+            {
+              "id": "k05",
+              "number": 5,
+              "file": "ist3_sc3_k05.png",
+              "image": "panels/ist3_sc3/k05.webp",
+              "thumb": "thumbs/ist3_sc3/k05.jpg"
+            },
+            {
+              "id": "k06",
+              "number": 6,
+              "file": "ist3_sc3_k06.png",
+              "image": "panels/ist3_sc3/k06.webp",
+              "thumb": "thumbs/ist3_sc3/k06.jpg"
+            },
+            {
+              "id": "k07",
+              "number": 7,
+              "file": "ist3_sc3_k07.png",
+              "image": "panels/ist3_sc3/k07.webp",
+              "thumb": "thumbs/ist3_sc3/k07.jpg"
+            },
+            {
+              "id": "k08",
+              "number": 8,
+              "file": "ist3_sc3_k08.png",
+              "image": "panels/ist3_sc3/k08.webp",
+              "thumb": "thumbs/ist3_sc3/k08.jpg"
+            },
+            {
+              "id": "k09",
+              "number": 9,
+              "file": "ist3_sc3_k09.png",
+              "image": "panels/ist3_sc3/k09.webp",
+              "thumb": "thumbs/ist3_sc3/k09.jpg"
+            },
+            {
+              "id": "k10",
+              "number": 10,
+              "file": "ist3_sc3_k10.png",
+              "image": "panels/ist3_sc3/k10.webp",
+              "thumb": "thumbs/ist3_sc3/k10.jpg"
+            },
+            {
+              "id": "k11",
+              "number": 11,
+              "file": "ist3_sc3_k11.png",
+              "image": "panels/ist3_sc3/k11.webp",
+              "thumb": "thumbs/ist3_sc3/k11.jpg"
+            },
+            {
+              "id": "k12",
+              "number": 12,
+              "file": "ist3_sc3_k12.png",
+              "image": "panels/ist3_sc3/k12.webp",
+              "thumb": "thumbs/ist3_sc3/k12.jpg"
+            }
+          ],
+          "balloons": {
+            "k01": [
+              {
+                "id": "m",
+                "speaker": "Марио",
+                "text": "Дай да вървим,\nвече сме близко.",
+                "box": [
+                  840.0,
+                  8.0,
+                  1264.0,
+                  156.0
+                ],
+                "tail": [
+                  993.6,
+                  173.6
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k02": [
+              {
+                "id": "r1",
+                "speaker": "Трафик контрол (радио)",
+                "text": "ЦЕЦА, не хвърляйте\nкотва в този район.",
+                "box": [
+                  16.0,
+                  4.0,
+                  516.0,
+                  152.0
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": false,
+                "join": "r2"
+              },
+              {
+                "id": "r2",
+                "speaker": "Трафик контрол (радио)",
+                "text": "Използвайте\nопределената\nкотвена стоянка.",
+                "box": [
+                  528.0,
+                  4.0,
+                  948.0,
+                  152.0
+                ],
+                "tail": [
+                  772.7,
+                  204.2
+                ],
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": true,
+                "join": "r1"
+              },
+              {
+                "id": "m",
+                "speaker": "Марио",
+                "text": "Чуваш ли\nкакво ти\nказват, бе?",
+                "box": [
+                  960.0,
+                  4.0,
+                  1268.0,
+                  200.0
+                ],
+                "tail": [
+                  1029.0,
+                  204.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "После.",
+                "box": [
+                  16.0,
+                  300.0,
+                  236.0,
+                  396.0
+                ],
+                "tail": [
+                  258.8,
+                  281.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k03": [
+              {
+                "id": "m",
+                "speaker": "Марио",
+                "text": "Хората плуват\nдо веригата ни.",
+                "box": [
+                  880.0,
+                  8.0,
+                  1264.0,
+                  156.0
+                ],
+                "tail": [
+                  1005.5,
+                  173.6
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k04": [
+              {
+                "id": "i1",
+                "speaker": "Инспекторката",
+                "text": "ЦЕЦА.\nОстанете на котва.",
+                "box": [
+                  16.0,
+                  4.0,
+                  486.0,
+                  152.0
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "i2"
+              },
+              {
+                "id": "i2",
+                "speaker": "Инспекторката",
+                "text": "Идвам на борда.",
+                "box": [
+                  16.0,
+                  160.0,
+                  436.0,
+                  256.0
+                ],
+                "tail": [
+                  457.7,
+                  209.8
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "i1"
+              }
+            ],
+            "k05": [
+              {
+                "id": "i1",
+                "speaker": "Инспекторката",
+                "text": "Трафик контролът\nви каза да не\nхвърляте тука.",
+                "box": [
+                  40.0,
+                  4.0,
+                  540.0,
+                  204.0
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "i2"
+              },
+              {
+                "id": "i2",
+                "speaker": "Инспекторката",
+                "text": "Това е от хиляда\nдо две хиляди и\nпетстотин лева.",
+                "box": [
+                  760.0,
+                  4.0,
+                  1240.0,
+                  204.0
+                ],
+                "tail": [
+                  742.8,
+                  182.0
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "i1"
+              }
+            ],
+            "k06": [
+              {
+                "id": "i1",
+                "speaker": "Инспекторката",
+                "text": "А котвата ви\nне е на стоянката.",
+                "box": [
+                  80.0,
+                  4.0,
+                  550.0,
+                  152.0
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "i2"
+              },
+              {
+                "id": "i2",
+                "speaker": "Инспекторката",
+                "text": "Отделно — пак\nот хиляда до две\nхиляди и петстотин.",
+                "box": [
+                  740.0,
+                  4.0,
+                  1260.0,
+                  204.0
+                ],
+                "tail": [
+                  733.0,
+                  176.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "i1"
+              },
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Два пъти\nпо толкова?",
+                "box": [
+                  16.0,
+                  210.0,
+                  266.0,
+                  358.0
+                ],
+                "tail": [
+                  264.8,
+                  299.4
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k07": [
+              {
+                "id": "m",
+                "speaker": "Марио",
+                "text": "Пази!",
+                "box": [
+                  400.0,
+                  8.0,
+                  600.0,
+                  108.0
+                ],
+                "tail": [
+                  479.6,
+                  147.7
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k08": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Нас ни глобявате,\nа на тоя пак нищо\nняма да му направите.",
+                "box": [
+                  16.0,
+                  4.0,
+                  561.0,
+                  174.0
+                ],
+                "tail": [
+                  299.4,
+                  174.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k09": [
+              {
+                "id": "r1",
+                "speaker": "Инспекторката (радио)",
+                "text": "Колеги, джет току-що,\nпри шамандурите\nна плажа.",
+                "box": [
+                  40.0,
+                  4.0,
+                  600.0,
+                  204.0
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": false,
+                "join": "r2"
+              },
+              {
+                "id": "r2",
+                "speaker": "Инспекторката (радио)",
+                "text": "Върви далеч над\nпет възела —\nдевет километра в час.",
+                "box": [
+                  720.0,
+                  4.0,
+                  1260.0,
+                  204.0
+                ],
+                "tail": [
+                  806.3,
+                  230.6
+                ],
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": true,
+                "join": "r1"
+              }
+            ],
+            "k10": [
+              {
+                "id": "r",
+                "speaker": "Инспекторката (радио)",
+                "text": "Мина покрай шамандурите,\nна по-малко от двеста метра.",
+                "box": [
+                  180.0,
+                  4.0,
+                  860.0,
+                  152.0
+                ],
+                "tail": [
+                  516.2,
+                  181.6
+                ],
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": true
+              }
+            ],
+            "k11": [
+              {
+                "id": "m1",
+                "speaker": "Марио",
+                "text": "Вдигай котвата.",
+                "box": [
+                  300.0,
+                  4.0,
+                  720.0,
+                  104.0
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "m2"
+              },
+              {
+                "id": "m2",
+                "speaker": "Марио",
+                "text": "И повече не спираме,\nдокато не стигнем.",
+                "box": [
+                  732.0,
+                  4.0,
+                  1262.0,
+                  152.0
+                ],
+                "tail": [
+                  728.8,
+                  129.5
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "m1"
+              }
+            ],
+            "k12": []
+          }
         }
       ]
     }
