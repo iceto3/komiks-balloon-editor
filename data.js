@@ -3205,6 +3205,427 @@ window.EDITOR_DEFAULTS = {
               }
             ]
           }
+        },
+        {
+          "id": "sc4",
+          "number": 4,
+          "title": "Сцена 4",
+          "prefix": "ist4_sc4",
+          "panels": [
+            {
+              "id": "k01",
+              "number": 1,
+              "file": "ist4_sc4_k01.png",
+              "image": "panels/ist4_sc4/k01.webp",
+              "thumb": "thumbs/ist4_sc4/k01.jpg"
+            },
+            {
+              "id": "k02",
+              "number": 2,
+              "file": "ist4_sc4_k02.png",
+              "image": "panels/ist4_sc4/k02.webp",
+              "thumb": "thumbs/ist4_sc4/k02.jpg"
+            },
+            {
+              "id": "k03",
+              "number": 3,
+              "file": "ist4_sc4_k03.png",
+              "image": "panels/ist4_sc4/k03.webp",
+              "thumb": "thumbs/ist4_sc4/k03.jpg"
+            },
+            {
+              "id": "k04",
+              "number": 4,
+              "file": "ist4_sc4_k04.png",
+              "image": "panels/ist4_sc4/k04.webp",
+              "thumb": "thumbs/ist4_sc4/k04.jpg"
+            },
+            {
+              "id": "k05",
+              "number": 5,
+              "file": "ist4_sc4_k05.png",
+              "image": "panels/ist4_sc4/k05.webp",
+              "thumb": "thumbs/ist4_sc4/k05.jpg"
+            },
+            {
+              "id": "k06",
+              "number": 6,
+              "file": "ist4_sc4_k06.png",
+              "image": "panels/ist4_sc4/k06.webp",
+              "thumb": "thumbs/ist4_sc4/k06.jpg"
+            },
+            {
+              "id": "k07",
+              "number": 7,
+              "file": "ist4_sc4_k07.png",
+              "image": "panels/ist4_sc4/k07.webp",
+              "thumb": "thumbs/ist4_sc4/k07.jpg"
+            },
+            {
+              "id": "k08",
+              "number": 8,
+              "file": "ist4_sc4_k08.png",
+              "image": "panels/ist4_sc4/k08.webp",
+              "thumb": "thumbs/ist4_sc4/k08.jpg"
+            }
+          ],
+          "balloons": {
+            "k01": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Салът е надут, скачам!\nЧантата идва с мен!",
+                "box": [
+                  678.2,
+                  70.0,
+                  1262.0,
+                  224
+                ],
+                "tail": [
+                  620,
+                  200
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Слизай\nоттам!",
+                "box": [
+                  40,
+                  100.0,
+                  289.7,
+                  254
+                ],
+                "tail": [
+                  350,
+                  215
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k02": [
+              {
+                "id": "f1",
+                "speaker": "Филип",
+                "text": "Яхтата\nпотъва! Ти\nоще ли ще\nкомандваш?",
+                "box": [
+                  5,
+                  3.0,
+                  297.5,
+                  219
+                ],
+                "tail": [
+                  345,
+                  200
+                ],
+                "fontSize": 40,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v1",
+                "speaker": "Васил",
+                "text": "Докато е под\nкраката ми,\nкомандвам аз и аз\nотговарям за вас\nдвамата.",
+                "box": [
+                  845,
+                  3.0,
+                  1219.1,
+                  252
+                ],
+                "tail": [
+                  805,
+                  175
+                ],
+                "fontSize": 38,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "v2"
+              },
+              {
+                "id": "v2",
+                "speaker": "Васил",
+                "text": "Никой не скача,\nдокато не кажа.",
+                "box": [
+                  934.0,
+                  270.0,
+                  1272.0,
+                  396
+                ],
+                "tail": null,
+                "fontSize": 38,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "v1"
+              }
+            ],
+            "k03": [
+              {
+                "id": "f1",
+                "speaker": "Филип",
+                "text": "Вътре ми е лаптопът!",
+                "box": [
+                  5,
+                  0.0,
+                  553.4,
+                  100
+                ],
+                "tail": [
+                  340,
+                  135
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "f2"
+              },
+              {
+                "id": "f2",
+                "speaker": "Филип",
+                "text": "Цял курс\nе вътре!",
+                "box": [
+                  535,
+                  105.0,
+                  824.8,
+                  259
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "f1"
+              },
+              {
+                "id": "v1",
+                "speaker": "Васил",
+                "text": "Остави\nчантата.",
+                "box": [
+                  985,
+                  3.0,
+                  1263.9,
+                  157
+                ],
+                "tail": [
+                  958,
+                  130
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "v2"
+              },
+              {
+                "id": "v2",
+                "speaker": "Васил",
+                "text": "Лаптоп ще си\nкупиш пак.",
+                "box": [
+                  889.5,
+                  225.0,
+                  1275.0,
+                  379
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "v1"
+              }
+            ],
+            "k04": [
+              {
+                "id": "v1",
+                "speaker": "Васил",
+                "text": "Дневникът, картите\nна рейса, ценностите и\nдокументите на кораба —",
+                "box": [
+                  639.8,
+                  3.0,
+                  1277.0,
+                  211
+                ],
+                "tail": [
+                  595,
+                  150
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "v2"
+              },
+              {
+                "id": "v2",
+                "speaker": "Васил",
+                "text": "в торбата,\nФилипе!",
+                "box": [
+                  5,
+                  5.0,
+                  319.3,
+                  159
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "v3"
+              },
+              {
+                "id": "v3",
+                "speaker": "Васил",
+                "text": "Тях първо,\nне твоя лаптоп!",
+                "box": [
+                  0,
+                  165.0,
+                  427.5,
+                  319
+                ],
+                "tail": [
+                  420,
+                  185
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "v2"
+              }
+            ],
+            "k05": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Добре бе,\nдобре. Дай я\nторбата, аз\nще я нося.",
+                "box": [
+                  5,
+                  3.0,
+                  330.6,
+                  239
+                ],
+                "tail": [
+                  335,
+                  215
+                ],
+                "fontSize": 44,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k06": [
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Хайде в сала.\nИ пази торбата.",
+                "box": [
+                  140.2,
+                  15.0,
+                  570.0,
+                  169
+                ],
+                "tail": [
+                  588,
+                  130
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Пазя я като\nочите си.",
+                "box": [
+                  880.5,
+                  100.0,
+                  1225.0,
+                  254
+                ],
+                "tail": [
+                  940,
+                  298
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k07": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Само да са ни чули…",
+                "box": [
+                  559.6,
+                  85.0,
+                  1093.0,
+                  185
+                ],
+                "tail": [
+                  735,
+                  238
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Чули са ни.\nСтига оня да не\nпее до сутринта.",
+                "box": [
+                  0,
+                  150.0,
+                  452.1,
+                  358
+                ],
+                "tail": [
+                  455,
+                  285
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k08": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Само да са\nни чули…",
+                "box": [
+                  940.5,
+                  5.0,
+                  1272.0,
+                  159
+                ],
+                "tail": [
+                  900,
+                  175
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Чули са ни.\nСтига оня\nда не пее\nдо сутринта.",
+                "box": [
+                  0,
+                  100.0,
+                  367.7,
+                  362
+                ],
+                "tail": [
+                  435,
+                  285
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ]
+          }
         }
       ]
     }
