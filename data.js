@@ -3589,6 +3589,399 @@ window.EDITOR_DEFAULTS = {
             ],
             "k08": []
           }
+        },
+        {
+          "id": "sc5",
+          "number": 5,
+          "title": "Сцена 5",
+          "prefix": "ist4_sc5",
+          "panels": [
+            {
+              "id": "k01",
+              "number": 1,
+              "file": "ist4_sc5_k01.png",
+              "image": "panels/ist4_sc5/k01.webp",
+              "thumb": "thumbs/ist4_sc5/k01.jpg"
+            },
+            {
+              "id": "k02",
+              "number": 2,
+              "file": "ist4_sc5_k02.png",
+              "image": "panels/ist4_sc5/k02.webp",
+              "thumb": "thumbs/ist4_sc5/k02.jpg"
+            },
+            {
+              "id": "k03",
+              "number": 3,
+              "file": "ist4_sc5_k03.png",
+              "image": "panels/ist4_sc5/k03.webp",
+              "thumb": "thumbs/ist4_sc5/k03.jpg"
+            },
+            {
+              "id": "k04",
+              "number": 4,
+              "file": "ist4_sc5_k04.png",
+              "image": "panels/ist4_sc5/k04.webp",
+              "thumb": "thumbs/ist4_sc5/k04.jpg"
+            },
+            {
+              "id": "k05",
+              "number": 5,
+              "file": "ist4_sc5_k05.png",
+              "image": "panels/ist4_sc5/k05.webp",
+              "thumb": "thumbs/ist4_sc5/k05.jpg"
+            },
+            {
+              "id": "k06",
+              "number": 6,
+              "file": "ist4_sc5_k06.png",
+              "image": "panels/ist4_sc5/k06.webp",
+              "thumb": "thumbs/ist4_sc5/k06.jpg"
+            },
+            {
+              "id": "k07",
+              "number": 7,
+              "file": "ist4_sc5_k07.png",
+              "image": "panels/ist4_sc5/k07.webp",
+              "thumb": "thumbs/ist4_sc5/k07.jpg"
+            }
+          ],
+          "balloons": {
+            "k01": [
+              {
+                "id": "s",
+                "speaker": "Спасител",
+                "text": "Хванете въжето!\nКолко сте на сала?",
+                "box": [
+                  250.0,
+                  25.0,
+                  728.1,
+                  177.3
+                ],
+                "tail": [
+                  402.7,
+                  199.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Двама. Яхтата\nе на дъното.",
+                "box": [
+                  780.0,
+                  50.0,
+                  1162.4,
+                  202.3
+                ],
+                "tail": [
+                  877.2,
+                  243.6
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k02": [
+              {
+                "id": "s1",
+                "speaker": "Спасител",
+                "text": "Сигналът ви от залез\nго имахме.",
+                "box": [
+                  20.0,
+                  10.0,
+                  549.5,
+                  162.3
+                ],
+                "tail": [
+                  369.9,
+                  205.7
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "s2"
+              },
+              {
+                "id": "s2",
+                "speaker": "Спасител",
+                "text": "После канала го\nзапуши някакъв певец.",
+                "box": [
+                  620.0,
+                  10.0,
+                  1203.8,
+                  162.3
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "s1"
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Само да го хвана\nтоя певец.",
+                "box": [
+                  640.0,
+                  168.0,
+                  1080.6,
+                  320.3
+                ],
+                "tail": [
+                  672.2,
+                  316.5
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k03": [
+              {
+                "id": "f1",
+                "speaker": "Филип",
+                "text": "Василе, виж кой\nе при буса.",
+                "box": [
+                  565.0,
+                  0.0,
+                  990.7,
+                  152.3
+                ],
+                "tail": [
+                  644.4,
+                  147.7
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "f2"
+              },
+              {
+                "id": "f2",
+                "speaker": "Филип",
+                "text": "Оня от\nджета във\nВарна!",
+                "box": [
+                  973.7,
+                  30.0,
+                  1272.0,
+                  238.5
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "f1"
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Той ли пя\nна канала?",
+                "box": [
+                  100.0,
+                  40.0,
+                  402.0,
+                  192.3
+                ],
+                "tail": [
+                  423.8,
+                  157.5
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k04": [
+              {
+                "id": "c",
+                "speaker": "Полицай",
+                "text": "Пак ти.\nСлушай внимателно.",
+                "box": [
+                  230.0,
+                  40.0,
+                  753.9,
+                  192.3
+                ],
+                "tail": [
+                  482.5,
+                  214.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "p",
+                "speaker": "Пияният",
+                "text": "Ама аз само\nпеех…",
+                "box": [
+                  800.0,
+                  300.0,
+                  1134.9,
+                  452.3
+                ],
+                "tail": [
+                  794.8,
+                  342.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k05": [
+              {
+                "id": "c1",
+                "speaker": "Полицай",
+                "text": "Правилата за радиообмена\nне ги спази — глоба\nот 500 до 5 000 лева.",
+                "box": [
+                  10.0,
+                  5.0,
+                  677.7,
+                  213.5
+                ],
+                "tail": [
+                  503.9,
+                  236.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "c2"
+              },
+              {
+                "id": "c2",
+                "speaker": "Полицай",
+                "text": "Пял си, докато\nхора потъваха.",
+                "box": [
+                  10.0,
+                  225.0,
+                  405.1,
+                  377.3
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "c1"
+              },
+              {
+                "id": "p",
+                "speaker": "Пияният",
+                "text": "Ама песента\nбеше хубава…",
+                "box": [
+                  880.0,
+                  300.0,
+                  1253.4,
+                  452.3
+                ],
+                "tail": [
+                  862.3,
+                  353.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k06": [
+              {
+                "id": "c1",
+                "speaker": "Полицай",
+                "text": "Капитанът на пристанището\nти нареди да освободиш\nканала.",
+                "box": [
+                  10.0,
+                  5.0,
+                  701.5,
+                  213.5
+                ],
+                "tail": [
+                  382.3,
+                  265.5
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "c2"
+              },
+              {
+                "id": "c2",
+                "speaker": "Полицай",
+                "text": "Не го изпълни —\nоще от 10 до\n250 лева.",
+                "box": [
+                  660.0,
+                  5.0,
+                  1081.9,
+                  213.5
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "c1"
+              },
+              {
+                "id": "p",
+                "speaker": "Пияният",
+                "text": "Сметката\nе за мен, а?",
+                "box": [
+                  250.0,
+                  215.0,
+                  569.7,
+                  367.3
+                ],
+                "tail": [
+                  556.9,
+                  375.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k07": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Пак на буса.\nТоя прави традиция.",
+                "box": [
+                  130.0,
+                  0.0,
+                  648.9,
+                  152.3
+                ],
+                "tail": [
+                  510.5,
+                  153.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Мен ме\nинтересуват\nсамо топъл чай\nи нова яхта.",
+                "box": [
+                  866.2,
+                  5.0,
+                  1272.0,
+                  269.6
+                ],
+                "tail": [
+                  853.2,
+                  171.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ]
+          }
         }
       ]
     }
