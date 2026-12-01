@@ -12,6 +12,381 @@ window.EDITOR_DEFAULTS = {
   "tailLength": 58,
   "stories": [
     {
+      "id": "ist2",
+      "number": 2,
+      "title": "История 2",
+      "scenes": [
+        {
+          "id": "sc5",
+          "number": 5,
+          "title": "Сцена 5",
+          "prefix": "ist2_sc5",
+          "panels": [
+            {
+              "id": "k01",
+              "number": 1,
+              "file": "ist2_sc5_k01.png",
+              "image": "panels/ist2_sc5/k01.webp",
+              "thumb": "thumbs/ist2_sc5/k01.jpg"
+            },
+            {
+              "id": "k02",
+              "number": 2,
+              "file": "ist2_sc5_k02.png",
+              "image": "panels/ist2_sc5/k02.webp",
+              "thumb": "thumbs/ist2_sc5/k02.jpg"
+            },
+            {
+              "id": "k03",
+              "number": 3,
+              "file": "ist2_sc5_k03.png",
+              "image": "panels/ist2_sc5/k03.webp",
+              "thumb": "thumbs/ist2_sc5/k03.jpg"
+            },
+            {
+              "id": "k04",
+              "number": 4,
+              "file": "ist2_sc5_k04.png",
+              "image": "panels/ist2_sc5/k04.webp",
+              "thumb": "thumbs/ist2_sc5/k04.jpg"
+            },
+            {
+              "id": "k05",
+              "number": 5,
+              "file": "ist2_sc5_k05.png",
+              "image": "panels/ist2_sc5/k05.webp",
+              "thumb": "thumbs/ist2_sc5/k05.jpg"
+            },
+            {
+              "id": "k06",
+              "number": 6,
+              "file": "ist2_sc5_k06.png",
+              "image": "panels/ist2_sc5/k06.webp",
+              "thumb": "thumbs/ist2_sc5/k06.jpg"
+            },
+            {
+              "id": "k07",
+              "number": 7,
+              "file": "ist2_sc5_k07.png",
+              "image": "panels/ist2_sc5/k07.webp",
+              "thumb": "thumbs/ist2_sc5/k07.jpg"
+            },
+            {
+              "id": "k08",
+              "number": 8,
+              "file": "ist2_sc5_k08.png",
+              "image": "panels/ist2_sc5/k08.webp",
+              "thumb": "thumbs/ist2_sc5/k08.jpg"
+            },
+            {
+              "id": "k09",
+              "number": 9,
+              "file": "ist2_sc5_k09.png",
+              "image": "panels/ist2_sc5/k09.webp",
+              "thumb": "thumbs/ist2_sc5/k09.jpg"
+            },
+            {
+              "id": "k10",
+              "number": 10,
+              "file": "ist2_sc5_k10.png",
+              "image": "panels/ist2_sc5/k10.webp",
+              "thumb": "thumbs/ist2_sc5/k10.jpg"
+            }
+          ],
+          "balloons": {
+            "k01": [
+              {
+                "id": "m",
+                "speaker": "Марио",
+                "text": "Искам българско име. И\n„ЦЕЦА“ да се чете отдалеч.",
+                "box": [
+                  14.0,
+                  8.0,
+                  689.2,
+                  160.3
+                ],
+                "tail": [
+                  404.5,
+                  210.0
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k02": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Значи само замазваме старото\nиме и пишем ЦЕЦА.",
+                "box": [
+                  14.0,
+                  8.0,
+                  773.6,
+                  160.3
+                ],
+                "tail": [
+                  196.9,
+                  181.8
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k03": [],
+            "k04": [
+              {
+                "id": "i1",
+                "speaker": "Инспекторката",
+                "text": "Спри!",
+                "box": [
+                  230.0,
+                  24.0,
+                  413.2,
+                  120.2
+                ],
+                "tail": [
+                  439.0,
+                  142.8
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "i2",
+                "speaker": "Инспекторката",
+                "text": "Ако сега изпишете новото име,\nтоку-що взетото свидетелство за\nрегистрация става невалидно.",
+                "box": [
+                  455.0,
+                  8.0,
+                  1270.0,
+                  216.5
+                ],
+                "tail": [
+                  753.7,
+                  255.6
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k05": [
+              {
+                "id": "i",
+                "speaker": "Инспекторката",
+                "text": "Корабният документ е\nневалиден, когато е\nизтекъл срокът, за който е\nиздаден, или няма\nежегодна заверка, ако се\nизисква такава; когато\nкорабът промени името си;\nи когато промени\nсобственика си.",
+                "box": [
+                  575.0,
+                  6.0,
+                  1245.5,
+                  551.4
+                ],
+                "tail": [
+                  533.8,
+                  291.8
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "m",
+                "speaker": "Марио",
+                "text": "Оф, пак ли\nдокументи?",
+                "box": [
+                  14.0,
+                  8.0,
+                  341.9,
+                  160.3
+                ],
+                "tail": [
+                  140.6,
+                  203.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k06": [
+              {
+                "id": "m",
+                "speaker": "Марио",
+                "text": "Кой го измисли\nтова сега?",
+                "box": [
+                  14.0,
+                  8.0,
+                  415.5,
+                  160.3
+                ],
+                "tail": [
+                  362.7,
+                  188.5
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "i",
+                "speaker": "Инспекторката",
+                "text": "Видът на корабните документи се\nопределя с Наредба № 5 за\nкорабните документи.",
+                "box": [
+                  450.0,
+                  8.0,
+                  1270.0,
+                  216.5
+                ],
+                "tail": [
+                  463.3,
+                  205.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k07": [
+              {
+                "id": "m",
+                "speaker": "Марио",
+                "text": "Сменяме името\nпо реда.",
+                "box": [
+                  100.0,
+                  8.0,
+                  512.5,
+                  160.3
+                ],
+                "tail": [
+                  448.1,
+                  190.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "i",
+                "speaker": "Инспекторката",
+                "text": "Ето новото\nсвидетелство.",
+                "box": [
+                  760.0,
+                  8.0,
+                  1143.1,
+                  160.3
+                ],
+                "tail": [
+                  958.4,
+                  179.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k08": [
+              {
+                "id": "m",
+                "speaker": "Марио",
+                "text": "Какво друго\nтрябва да\nнапиша?",
+                "box": [
+                  10.0,
+                  6.0,
+                  341.1,
+                  214.5
+                ],
+                "tail": [
+                  371.6,
+                  209.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "i1",
+                "speaker": "Инспекторката",
+                "text": "Корабите се индивидуализират\nпо име или номер, националност,\nпристанище на регистрация,\nбруто и нето тонаж.",
+                "box": [
+                  380.0,
+                  0.0,
+                  1186.0,
+                  240.6
+                ],
+                "tail": [
+                  942.6,
+                  239.5
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "i2",
+                "speaker": "Инспекторката",
+                "text": "Но трябва да\nнапишеш само името\nи пристанището на\nрегистрация.",
+                "box": [
+                  700.0,
+                  452.0,
+                  1238.1,
+                  704.6
+                ],
+                "tail": [
+                  934.7,
+                  439.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k09": [
+              {
+                "id": "m",
+                "speaker": "Марио",
+                "text": "А къде се пише\nпристанището?",
+                "box": [
+                  10.0,
+                  8.0,
+                  417.1,
+                  160.3
+                ],
+                "tail": [
+                  374.5,
+                  185.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "i",
+                "speaker": "Инспекторката",
+                "text": "На кърмата, или на бордовете\nв кърмовата част.",
+                "box": [
+                  533.8,
+                  8.0,
+                  1270.0,
+                  160.3
+                ],
+                "tail": [
+                  938.3,
+                  190.8
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k10": []
+          }
+        }
+      ]
+    },
+    {
       "id": "ist3",
       "number": 3,
       "title": "История 3",
