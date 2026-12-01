@@ -3277,8 +3277,8 @@ window.EDITOR_DEFAULTS = {
                 "text": "Салът е надут, скачам!\nЧантата идва с мен!",
                 "box": [
                   678.2,
-                  70.0,
-                  1262.0,
+                  70,
+                  1262,
                   224
                 ],
                 "tail": [
@@ -3295,7 +3295,7 @@ window.EDITOR_DEFAULTS = {
                 "text": "Слизай\nоттам!",
                 "box": [
                   40,
-                  100.0,
+                  100,
                   289.7,
                   254
                 ],
@@ -3315,7 +3315,7 @@ window.EDITOR_DEFAULTS = {
                 "text": "Яхтата\nпотъва! Ти\nоще ли ще\nкомандваш?",
                 "box": [
                   5,
-                  3.0,
+                  3,
                   297.5,
                   219
                 ],
@@ -3330,10 +3330,10 @@ window.EDITOR_DEFAULTS = {
               {
                 "id": "v1",
                 "speaker": "Васил",
-                "text": "Докато е под\nкраката ми,\nкомандвам аз и аз\nотговарям за вас\nдвамата.",
+                "text": "Докато е под\nкраката ми,\nкомандвам аз и аз\nотговарям за нас\nдвамата.",
                 "box": [
                   845,
-                  3.0,
+                  3,
                   1219.1,
                   252
                 ],
@@ -3351,9 +3351,9 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Васил",
                 "text": "Никой не скача,\nдокато не кажа.",
                 "box": [
-                  934.0,
-                  270.0,
-                  1272.0,
+                  934,
+                  270,
+                  1272,
                   396
                 ],
                 "tail": null,
@@ -3370,15 +3370,15 @@ window.EDITOR_DEFAULTS = {
                 "text": "Вътре ми е лаптопът!",
                 "box": [
                   5,
-                  0.0,
-                  553.4,
-                  100
+                  0,
+                  416.6,
+                  91.5
                 ],
                 "tail": [
                   340,
                   135
                 ],
-                "fontSize": 50,
+                "fontSize": 40,
                 "kind": "normal",
                 "hasTail": true,
                 "join": "f2"
@@ -3388,13 +3388,13 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Филип",
                 "text": "Цял курс\nе вътре!",
                 "box": [
-                  535,
-                  105.0,
-                  824.8,
-                  259
+                  480.3,
+                  22,
+                  710,
+                  155.5
                 ],
                 "tail": null,
-                "fontSize": 50,
+                "fontSize": 40,
                 "kind": "normal",
                 "hasTail": false,
                 "join": "f1"
@@ -3405,7 +3405,7 @@ window.EDITOR_DEFAULTS = {
                 "text": "Остави\nчантата.",
                 "box": [
                   985,
-                  3.0,
+                  3,
                   1263.9,
                   157
                 ],
@@ -3413,7 +3413,7 @@ window.EDITOR_DEFAULTS = {
                   958,
                   130
                 ],
-                "fontSize": 50,
+                "fontSize": 42,
                 "kind": "normal",
                 "hasTail": true,
                 "join": "v2"
@@ -3423,13 +3423,13 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Васил",
                 "text": "Лаптоп ще си\nкупиш пак.",
                 "box": [
-                  889.5,
-                  225.0,
-                  1275.0,
-                  379
+                  1022,
+                  218.6,
+                  1248.6,
+                  334.5
                 ],
                 "tail": null,
-                "fontSize": 50,
+                "fontSize": 40,
                 "kind": "normal",
                 "hasTail": false,
                 "join": "v1"
@@ -3441,16 +3441,16 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Васил",
                 "text": "Дневникът, картите\nна рейса, ценностите и\nдокументите на кораба —",
                 "box": [
-                  639.8,
-                  3.0,
-                  1277.0,
-                  211
+                  -3.8,
+                  25.8,
+                  220.3,
+                  291
                 ],
                 "tail": [
-                  595,
-                  150
+                  -48.6,
+                  172.8
                 ],
-                "fontSize": 50,
+                "fontSize": 36,
                 "kind": "normal",
                 "hasTail": true,
                 "join": "v2"
@@ -3460,13 +3460,13 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Васил",
                 "text": "в торбата,\nФилипе!",
                 "box": [
-                  5,
-                  5.0,
-                  319.3,
-                  159
+                  -5.1,
+                  384.4,
+                  183.7,
+                  507.5
                 ],
                 "tail": null,
-                "fontSize": 50,
+                "fontSize": 40,
                 "kind": "normal",
                 "hasTail": false,
                 "join": "v3"
@@ -3476,16 +3476,16 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Васил",
                 "text": "Тях първо,\nне твоя лаптоп!",
                 "box": [
-                  0,
-                  165.0,
-                  427.5,
-                  319
+                  676,
+                  228.1,
+                  983.3,
+                  409.9
                 ],
                 "tail": [
-                  420,
-                  185
+                  602.9,
+                  169.5
                 ],
-                "fontSize": 50,
+                "fontSize": 40,
                 "kind": "normal",
                 "hasTail": true,
                 "join": "v2"
@@ -3498,7 +3498,7 @@ window.EDITOR_DEFAULTS = {
                 "text": "Добре бе,\nдобре. Дай я\nторбата, аз\nще я нося.",
                 "box": [
                   5,
-                  3.0,
+                  3,
                   330.6,
                   239
                 ],
@@ -3518,8 +3518,8 @@ window.EDITOR_DEFAULTS = {
                 "text": "Хайде в сала.\nИ пази торбата.",
                 "box": [
                   140.2,
-                  15.0,
-                  570.0,
+                  15,
+                  570,
                   169
                 ],
                 "tail": [
@@ -3536,8 +3536,8 @@ window.EDITOR_DEFAULTS = {
                 "text": "Пазя я като\nочите си.",
                 "box": [
                   880.5,
-                  100.0,
-                  1225.0,
+                  100,
+                  1225,
                   254
                 ],
                 "tail": [
@@ -3555,76 +3555,39 @@ window.EDITOR_DEFAULTS = {
                 "speaker": "Филип",
                 "text": "Само да са ни чули…",
                 "box": [
-                  559.6,
-                  85.0,
-                  1093.0,
-                  185
+                  39.1,
+                  81.3,
+                  453.2,
+                  152.5
                 ],
                 "tail": [
-                  735,
-                  238
+                  423.5,
+                  258.7
                 ],
-                "fontSize": 50,
+                "fontSize": 40,
                 "kind": "normal",
                 "hasTail": true
               },
               {
                 "id": "v",
                 "speaker": "Васил",
-                "text": "Чули са ни.\nСтига оня да не\nпее до сутринта.",
+                "text": "Май ни чуха, преди припева.",
                 "box": [
-                  0,
-                  150.0,
-                  452.1,
-                  358
+                  538,
+                  37,
+                  890.4,
+                  175.9
                 ],
                 "tail": [
-                  455,
-                  285
+                  735,
+                  230.5
                 ],
-                "fontSize": 50,
+                "fontSize": 36,
                 "kind": "normal",
                 "hasTail": true
               }
             ],
-            "k08": [
-              {
-                "id": "f",
-                "speaker": "Филип",
-                "text": "Само да са\nни чули…",
-                "box": [
-                  940.5,
-                  5.0,
-                  1272.0,
-                  159
-                ],
-                "tail": [
-                  900,
-                  175
-                ],
-                "fontSize": 50,
-                "kind": "normal",
-                "hasTail": true
-              },
-              {
-                "id": "v",
-                "speaker": "Васил",
-                "text": "Чули са ни.\nСтига оня\nда не пее\nдо сутринта.",
-                "box": [
-                  0,
-                  100.0,
-                  367.7,
-                  362
-                ],
-                "tail": [
-                  435,
-                  285
-                ],
-                "fontSize": 50,
-                "kind": "normal",
-                "hasTail": true
-              }
-            ]
+            "k08": []
           }
         }
       ]
