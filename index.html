@@ -16,7 +16,9 @@
       <div class="row">
         <div class="title">
           <h1>Балончета</h1>
-          <span class="sub">История 3, Сцена 1</span>
+          <span class="sub" id="contextLabel">История 3 · Сцена 1 · Кадър 1</span>
+          <select id="storySelect" class="context-select" aria-label="История" hidden></select>
+          <select id="sceneSelect" class="context-select" aria-label="Сцена" hidden></select>
         </div>
         <div class="nav">
           <button class="icon" id="btnPrev" type="button" aria-label="Предишен кадър">‹</button>
@@ -32,16 +34,24 @@
           <option value="radio">Радио</option>
           <option value="none">Без опашка</option>
         </select>
+        <div class="font-size" id="fontSizeWrap">
+          <button id="btnFontMinus" type="button" disabled aria-label="Намали текста">А−</button>
+          <input id="fontSlider" type="range" min="14" max="80" step="2" value="50" disabled aria-label="Размер на текста">
+          <span id="fontSizeLabel">50</span>
+          <button id="btnFontPlus" type="button" disabled aria-label="Увеличи текста">А+</button>
+        </div>
         <button id="btnText" type="button" disabled>Текст</button>
-        <button id="btnPng" class="primary" type="button">Свали PNG</button>
+        <button id="btnShare" class="share" type="button">Изпрати</button>
+        <button id="btnPng" type="button">Свали PNG</button>
         <button id="btnMore" class="only-narrow" type="button">Още</button>
         <div class="more-actions" id="moreActions">
+          <button id="btnShareAll" type="button">Изпрати всички</button>
           <button id="btnAll" type="button">Свали всички</button>
           <button id="btnJson" type="button">Копирай позиции (JSON)</button>
           <button id="btnReset" type="button">Върни началното</button>
         </div>
       </div>
-      <p class="hint">Плъзни балона, ъгъла за размера, оранжевата точка за опашката. Докосни двукратно за текст. Състоянието се пази в този браузър.</p>
+      <p class="hint">Плъзни балона, ъгъла за размера, оранжевата точка за опашката. А− / А+ сменят размера на текста. „Изпрати“ праща PNG-то и позициите през менюто за споделяне. Състоянието се пази в този браузър.</p>
     </header>
 
     <div class="stage-wrap" id="stageWrap">
@@ -61,6 +71,11 @@
         <div class="field">
           <label for="speakerInput">Говорещ</label>
           <input id="speakerInput" type="text" autocomplete="off">
+        </div>
+        <div class="font-size inspector-font">
+          <button id="btnFontMinus2" type="button" aria-label="Намали текста">А−</button>
+          <span id="fontSizeLabel2">50</span>
+          <button id="btnFontPlus2" type="button" aria-label="Увеличи текста">А+</button>
         </div>
         <button id="btnCloseEdit" type="button">Готово</button>
       </div>

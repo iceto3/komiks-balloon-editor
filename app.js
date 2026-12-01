@@ -1,10 +1,11 @@
-/* Редактор за балончета, История 3, Сцена 1 */
+/* Редактор за балончета */
 const W = 1280, H = 720;
 const FS = 50, LH = 54, PADX = 30, PADY = 20, TW = 21, TLEN = 58;
+const FS_MIN = 14, FS_MAX = 80, FS_STEP = 2;
 const MAX_TAIL = 70;
-const STORAGE_KEY = "komiks-balloon-editor-ist3-sc1-v1";
+const STORAGE_KEY = "komiks-balloon-editor-v2";
+const STORAGE_KEY_LEGACY = "komiks-balloon-editor-ist3-sc1-v1";
 const DEFAULTS = window.EDITOR_DEFAULTS;
-const PANEL_IDS = Object.keys(DEFAULTS.panels);
 
 const $ = (id) => document.getElementById(id);
 const panelImg = $("panelImg");
@@ -18,37 +19,86 @@ const textInput = $("textInput");
 const speakerInput = $("speakerInput");
 const kindSelect = $("kindSelect");
 
-let state = loadState();
-let current = 0; // 0..11
+let storyId = DEFAULTS.stories[0].id;
+let sceneId = DEFAULTS.stories[0].scenes[0].id;
+let current = 0;
 let selectedId = null;
 let drag = null;
 let lastTap = { t: 0, id: null };
 let images = {};
 let fontReady = false;
+let stateByScene = loadState();
 
 function deepClone(x) { return JSON.parse(JSON.stringify(x)); }
 
-function defaultPanel(key) {
-  return deepClone(DEFAULTS.panels[key]).map((b) => ({
+function stories() { return DEFAULTS.stories; }
+function story() { return stories().find((s) => s.id === storyId) || stories()[0]; }
+function scene() {
+  const st = story();
+  return st.scenes.find((s) => s.id === sceneId) || st.scenes[0];
+}
+function scenePrefix() { return scene().prefix; }
+function panelList() { return scene().panels; }
+function panelCount() { return panelList().length; }
+function panelMeta(i) { return panelList()[(i + panelCount()) % panelCount()]; }
+function panelKey(i) { return panelMeta(i).id; }
+function panelFileName(i) { return panelMeta(i).file; }
+function panelImage(i) { return panelMeta(i).image; }
+function panelThumb(i) { return panelMeta(i).thumb; }
+function positionsFileName() { return scenePrefix() + "_positions.json"; }
+function state() { return stateByScene[scenePrefix()]; }
+function balloons() { return state()[panelKey(current)]; }
+
+function normalizeBalloon(b) {
+  const fontSize = Number.isFinite(Number(b.fontSize)) ? Number(b.fontSize) : FS;
+  return {
     ...b,
     box: b.box.slice(),
     tail: b.tail ? b.tail.slice() : null,
     toward: b.toward ? b.toward.slice() : null,
-  }));
+    fontSize: Math.min(FS_MAX, Math.max(FS_MIN, fontSize)),
+  };
+}
+
+function defaultPanel(sc, key) {
+  return deepClone((sc.balloons && sc.balloons[key]) || []).map(normalizeBalloon);
+}
+
+function defaultSceneState(sc) {
+  const o = {};
+  for (const p of sc.panels) o[p.id] = defaultPanel(sc, p.id);
+  return o;
+}
+
+function emptyState() {
+  const all = {};
+  for (const st of stories()) {
+    for (const sc of st.scenes) all[sc.prefix] = defaultSceneState(sc);
+  }
+  return all;
+}
+
+function adoptPanels(target, incoming) {
+  if (!incoming) return;
+  for (const key of Object.keys(target)) {
+    if (Array.isArray(incoming[key]) && incoming[key].length) {
+      target[key] = incoming[key].map(normalizeBalloon);
+    }
+  }
 }
 
 function loadState() {
-  const blank = {};
-  for (const k of PANEL_IDS) blank[k] = defaultPanel(k);
+  const blank = emptyState();
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem(STORAGE_KEY_LEGACY);
     if (!raw) return blank;
     const saved = JSON.parse(raw);
-    if (!saved || !saved.panels) return blank;
-    for (const k of PANEL_IDS) {
-      if (Array.isArray(saved.panels[k]) && saved.panels[k].length) {
-        blank[k] = saved.panels[k];
-      }
+    if (!saved) return blank;
+    if (saved.scenes) {
+      for (const prefix of Object.keys(blank)) adoptPanels(blank[prefix], saved.scenes[prefix]);
+    } else if (saved.panels) {
+      const prefix = (saved.prefix || stories()[0].scenes[0].prefix);
+      if (blank[prefix]) adoptPanels(blank[prefix], saved.panels);
     }
     return blank;
   } catch (e) {
@@ -58,12 +108,25 @@ function loadState() {
 
 function saveState() {
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify({ version: 1, panels: state }));
+    localStorage.setItem(STORAGE_KEY, JSON.stringify({
+      version: 2,
+      storyId,
+      sceneId,
+      current,
+      scenes: stateByScene,
+    }));
   } catch (e) { /* quota / private mode */ }
 }
 
-function panelKey(i) { return PANEL_IDS[i]; }
-function balloons() { return state[panelKey(current)]; }
+function fontSizeOf(b) {
+  const n = Number(b && b.fontSize);
+  if (!Number.isFinite(n)) return FS;
+  return Math.min(FS_MAX, Math.max(FS_MIN, Math.round(n)));
+}
+
+function lineHeightIdeal(fs) {
+  return Math.max(Math.round(fs * 1.08), fs + 2);
+}
 
 function toast(msg) {
   const el = $("toast");
@@ -202,12 +265,14 @@ function fontSpec(b, size) {
   return italic + "700 " + size + "px \"Roboto Condensed\"";
 }
 
-function lineHeightFor(b, lines) {
+function lineHeightFor(b, lines, fs) {
+  fs = fs || fontSizeOf(b);
+  const ideal = lineHeightIdeal(fs);
   const boxH = b.box[3] - b.box[1];
   const n = Math.max(lines.length, 1);
-  const available = Math.max(boxH - 6, FS);
+  const available = Math.max(boxH - 6, 8);
   const fit = available / n;
-  return Math.min(LH, Math.max(FS, fit));
+  return Math.max(8, Math.min(ideal, fit));
 }
 
 function wrapText(text, maxWidth, b, size, c) {
@@ -343,9 +408,10 @@ function drawBalloonSet(c, list, opts) {
     hideJoinAfter(c, b);
     const [cx, cy] = boxCenter(b.box);
     const maxW = Math.max(b.box[2] - b.box[0] - 20, 40);
-    const lines = wrapText(b.text, maxW, b, FS, c);
-    const lh = lineHeightFor(b, lines);
-    drawLines(c, cx, cy, lines, b, FS, lh);
+    const fs = fontSizeOf(b);
+    const lines = wrapText(b.text, maxW, b, fs, c);
+    const lh = lineHeightFor(b, lines, fs);
+    drawLines(c, cx, cy, lines, b, fs, lh);
   }
 }
 
@@ -418,42 +484,83 @@ function placeHandles() {
 
 /* ---------- panel nav ---------- */
 function preload(i) {
-  const key = panelKey(i);
-  if (images[key]) return images[key];
+  const meta = panelMeta(i);
+  const cacheKey = scenePrefix() + ":" + meta.id;
+  if (images[cacheKey]) return images[cacheKey];
   const img = new Image();
-  img.src = "panels/" + key + ".webp";
-  images[key] = new Promise((res) => {
+  img.src = meta.image;
+  images[cacheKey] = new Promise((res) => {
     if (img.complete && img.naturalWidth) res(img);
     else img.onload = () => res(img);
     img.onerror = () => res(img);
   });
-  images[key].img = img;
-  return images[key];
+  images[cacheKey].img = img;
+  return images[cacheKey];
+}
+
+function contextTitle() {
+  const st = story();
+  const sc = scene();
+  const p = panelMeta(current);
+  return st.title + " · " + sc.title + " · Кадър " + p.number;
 }
 
 function showPanel(i, opts) {
-  current = (i + 12) % 12;
+  const n = panelCount();
+  current = ((i % n) + n) % n;
   selectedId = null;
-  $("panelLabel").textContent = "Кадър " + (current + 1) + " от 12";
+  $("panelLabel").textContent = "Кадър " + panelMeta(current).number + " от " + n;
+  $("contextLabel").textContent = contextTitle();
+  document.title = "Редактор за балончета — " + contextTitle();
   $("btnPrev").disabled = false;
   $("btnNext").disabled = false;
   thumbsEl.querySelectorAll(".thumb").forEach((el, idx) => {
     el.classList.toggle("active", idx === current);
   });
   const key = panelKey(current);
-  panelImg.alt = "Кадър " + (current + 1);
+  panelImg.alt = contextTitle();
   preload(current).then((img) => {
     if (panelKey(current) === key) panelImg.src = img.src;
   });
-  preload((current + 1) % 12);
-  preload((current + 11) % 12);
+  preload((current + 1) % n);
+  preload((current + n - 1) % n);
   closeInspector(true);
   renderOverlay();
   updateChrome();
+  saveState();
   if (!opts || !opts.skipScroll) {
     const t = thumbsEl.querySelector(".thumb.active");
     if (t) t.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
   }
+}
+
+function updateFontControls() {
+  const b = balloons().find((x) => x.id === selectedId);
+  const has = !!b;
+  const fs = has ? fontSizeOf(b) : FS;
+  for (const id of ["btnFontMinus", "btnFontPlus", "fontSlider", "btnFontMinus2", "btnFontPlus2"]) {
+    const el = $(id);
+    if (el) el.disabled = !has;
+  }
+  if ($("fontSlider")) $("fontSlider").value = String(fs);
+  if ($("fontSizeLabel")) $("fontSizeLabel").textContent = String(fs);
+  if ($("fontSizeLabel2")) $("fontSizeLabel2").textContent = String(fs);
+}
+
+function setFontSize(next) {
+  const b = balloons().find((x) => x.id === selectedId);
+  if (!b) return;
+  const fs = Math.min(FS_MAX, Math.max(FS_MIN, Math.round(next / FS_STEP) * FS_STEP));
+  b.fontSize = fs;
+  updateFontControls();
+  renderOverlay();
+  saveState();
+}
+
+function nudgeFont(delta) {
+  const b = balloons().find((x) => x.id === selectedId);
+  if (!b) return;
+  setFontSize(fontSizeOf(b) + delta);
 }
 
 function updateChrome() {
@@ -465,6 +572,7 @@ function updateChrome() {
   if (b) {
     kindSelect.value = b.kind === "radio" ? "radio" : (b.hasTail === false || b.kind === "none" ? "none" : "normal");
   }
+  updateFontControls();
 }
 
 function openInspector(b) {
@@ -651,6 +759,7 @@ function addBalloon() {
     kind: "normal",
     hasTail: true,
     seed: 1.7,
+    fontSize: FS,
     tail: [640, 230],
     toward: [640, 230],
   };
@@ -707,7 +816,7 @@ async function resetCurrent() {
   const ok = await confirmReset();
   if (!ok) return;
   const key = panelKey(current);
-  state[key] = defaultPanel(key);
+  state()[key] = defaultPanel(scene(), key);
   selectedId = null;
   closeInspector();
   renderOverlay();
@@ -740,7 +849,7 @@ async function renderExport(i) {
   c.fillStyle = "#000";
   c.fillRect(0, 0, W, H);
   c.drawImage(img, 0, 0, W, H);
-  drawBalloonSet(c, state[panelKey(i)]);
+  drawBalloonSet(c, state()[panelKey(i)]);
   const blob = await new Promise((res) => off.toBlob(res, "image/png"));
   return blob;
 }
@@ -759,7 +868,7 @@ function downloadBlob(blob, name) {
 async function exportCurrent() {
   toast("Приготвям PNG…");
   const blob = await renderExport(current);
-  const name = "ist3_sc1_k" + String(current + 1).padStart(2, "0") + ".png";
+  const name = panelFileName(current);
   downloadBlob(blob, name);
   toast("Свален е " + name);
 }
@@ -817,44 +926,150 @@ async function makeZip(files) {
   return new Blob([concat([...locals, central, end])], { type: "application/zip" });
 }
 
+function serializeBalloon(b) {
+  return {
+    id: b.id,
+    speaker: b.speaker || "",
+    text: b.text,
+    box: b.box.map((n) => Math.round(n * 10) / 10),
+    tail: b.tail ? b.tail.map((n) => Math.round(n * 10) / 10) : null,
+    fontSize: fontSizeOf(b),
+    kind: b.kind === "radio" ? "radio" : "normal",
+    hasTail: b.hasTail !== false && b.kind !== "none",
+    join: b.join || undefined,
+  };
+}
+
+function positionsPayload() {
+  const st = story();
+  const sc = scene();
+  const panels = {};
+  for (const p of sc.panels) {
+    panels[p.id] = (state()[p.id] || []).map(serializeBalloon);
+  }
+  return {
+    story: st.number,
+    scene: sc.number,
+    prefix: sc.prefix,
+    currentPanel: panelKey(current),
+    exported: panelFileName(current),
+    size: [W, H],
+    panels,
+  };
+}
+
+function positionsBlob() {
+  const text = JSON.stringify(positionsPayload(), null, 2);
+  return new Blob([text], { type: "application/json" });
+}
+
+function positionsText() {
+  return JSON.stringify(positionsPayload(), null, 2);
+}
+
 async function exportAll() {
-  toast("Приготвям 12-те кадъра…");
+  const n = panelCount();
+  toast("Приготвям " + n + "-те кадъра…");
   const files = [];
-  for (let i = 0; i < 12; i++) {
+  for (let i = 0; i < n; i++) {
     const blob = await renderExport(i);
     const buf = new Uint8Array(await blob.arrayBuffer());
-    const name = "ist3_sc1_k" + String(i + 1).padStart(2, "0") + ".png";
-    files.push({ name, data: buf });
-    toast("Кадър " + (i + 1) + " от 12…");
+    files.push({ name: panelFileName(i), data: buf });
+    toast("Кадър " + (i + 1) + " от " + n + "…");
   }
+  const json = new TextEncoder().encode(positionsText());
+  files.push({ name: positionsFileName(), data: json });
   const zip = await makeZip(files);
-  downloadBlob(zip, "ist3_sc1_baloncheta.zip");
-  toast("Свалени са всичките 12 кадъра.");
+  downloadBlob(zip, scenePrefix() + "_baloncheta.zip");
+  toast("Свалени са всички кадри и позициите.");
 }
 
 function exportJson() {
-  const out = {
-    scene: "ist3_sc1",
-    size: [W, H],
-    panels: {},
-  };
-  for (const k of PANEL_IDS) {
-    out.panels[k] = state[k].map((b) => ({
-      id: b.id,
-      speaker: b.speaker || "",
-      text: b.text,
-      box: b.box.map((n) => Math.round(n * 10) / 10),
-      tail: b.tail ? b.tail.map((n) => Math.round(n * 10) / 10) : null,
-      kind: b.kind === "radio" ? "radio" : "normal",
-      hasTail: b.hasTail !== false && b.kind !== "none",
-      join: b.join || undefined,
-    }));
-  }
-  const text = JSON.stringify(out, null, 2);
+  const text = positionsText();
   const done = () => toast("Копирах позициите.");
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
   } else fallbackCopy(text, done);
+}
+
+function canShareFiles(files) {
+  try {
+    return !!(navigator.share && typeof navigator.canShare === "function" && navigator.canShare({ files }));
+  } catch (e) {
+    return false;
+  }
+}
+
+async function toShareFiles(items) {
+  return items.map((it) => new File([it.blob], it.name, { type: it.type || it.blob.type || "application/octet-stream" }));
+}
+
+async function shareOrDownload(items, opts) {
+  opts = opts || {};
+  const files = await toShareFiles(items);
+  if (canShareFiles(files)) {
+    try {
+      await navigator.share({
+        files,
+        title: opts.title || contextTitle(),
+        text: opts.text || contextTitle(),
+      });
+      toast("Готово. Избра как да го изпратиш.");
+      return "share";
+    } catch (e) {
+      if (e && e.name === "AbortError") return "abort";
+      console.warn("share failed, falling back", e);
+    }
+  }
+  if (items.length === 1) {
+    downloadBlob(items[0].blob, items[0].name);
+    toast("Свален е " + items[0].name);
+    return "download";
+  }
+  const zipFiles = [];
+  for (const it of items) {
+    zipFiles.push({ name: it.name, data: new Uint8Array(await it.blob.arrayBuffer()) });
+  }
+  const zip = await makeZip(zipFiles);
+  const zipName = opts.zipName || (scenePrefix() + "_baloncheta.zip");
+  downloadBlob(zip, zipName);
+  toast("Свалянето е като архив: " + zipName);
+  return "download";
+}
+
+async function shareCurrent() {
+  toast("Приготвям кадъра…");
+  const png = await renderExport(current);
+  const name = panelFileName(current);
+  const json = positionsBlob();
+  await shareOrDownload(
+    [
+      { name, blob: png, type: "image/png" },
+      { name: positionsFileName(), blob: json, type: "application/json" },
+    ],
+    {
+      title: contextTitle(),
+      text: "Кадър " + panelFileName(current) + " и позиции",
+      zipName: scenePrefix() + "_" + panelKey(current) + ".zip",
+    }
+  );
+}
+
+async function shareAll() {
+  const n = panelCount();
+  toast("Приготвям " + n + "-те кадъра…");
+  const items = [];
+  for (let i = 0; i < n; i++) {
+    const blob = await renderExport(i);
+    items.push({ name: panelFileName(i), blob, type: "image/png" });
+    toast("Кадър " + (i + 1) + " от " + n + "…");
+  }
+  items.push({ name: positionsFileName(), blob: positionsBlob(), type: "application/json" });
+  await shareOrDownload(items, {
+    title: story().title + " · " + scene().title,
+    text: "Всички кадри и позиции",
+    zipName: scenePrefix() + "_baloncheta.zip",
+  });
 }
 
 function fallbackCopy(text, done) {
@@ -872,20 +1087,63 @@ function fallbackCopy(text, done) {
 /* ---------- thumbs & events ---------- */
 function buildThumbs() {
   thumbsEl.innerHTML = "";
-  for (let i = 0; i < 12; i++) {
+  const n = panelCount();
+  for (let i = 0; i < n; i++) {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "thumb" + (i === current ? " active" : "");
-    btn.setAttribute("aria-label", "Кадър " + (i + 1));
+    btn.setAttribute("aria-label", "Кадър " + panelMeta(i).number);
     const img = document.createElement("img");
-    img.src = "thumbs/" + panelKey(i) + ".jpg";
+    img.src = panelThumb(i);
     img.alt = "";
     const sp = document.createElement("span");
-    sp.textContent = String(i + 1);
+    sp.textContent = String(panelMeta(i).number);
     btn.append(img, sp);
     btn.addEventListener("click", () => showPanel(i));
     thumbsEl.appendChild(btn);
   }
+}
+
+function fillContextSelects() {
+  const stSel = $("storySelect");
+  const scSel = $("sceneSelect");
+  stSel.innerHTML = "";
+  stories().forEach((st) => {
+    const o = document.createElement("option");
+    o.value = st.id;
+    o.textContent = st.title;
+    if (st.id === storyId) o.selected = true;
+    stSel.appendChild(o);
+  });
+  stSel.hidden = stories().length < 2;
+  scSel.innerHTML = "";
+  story().scenes.forEach((sc) => {
+    const o = document.createElement("option");
+    o.value = sc.id;
+    o.textContent = sc.title;
+    if (sc.id === sceneId) o.selected = true;
+    scSel.appendChild(o);
+  });
+  scSel.hidden = story().scenes.length < 2;
+}
+
+function switchStory(id) {
+  storyId = id;
+  sceneId = story().scenes[0].id;
+  current = 0;
+  selectedId = null;
+  fillContextSelects();
+  buildThumbs();
+  showPanel(0);
+}
+
+function switchScene(id) {
+  sceneId = id;
+  current = 0;
+  selectedId = null;
+  fillContextSelects();
+  buildThumbs();
+  showPanel(0);
 }
 
 function bind() {
@@ -900,10 +1158,19 @@ function bind() {
   $("btnMore").addEventListener("click", () => {
     $("moreActions").classList.toggle("open");
   });
+  $("btnShare").addEventListener("click", () => shareCurrent().catch((e) => toast("Не успях да изпратя кадъра.")));
+  $("btnShareAll").addEventListener("click", () => shareAll().catch((e) => toast("Не успях да изпратя кадрите.")));
   $("btnPng").addEventListener("click", () => exportCurrent().catch((e) => toast("Не успях да сваля PNG.")));
   $("btnAll").addEventListener("click", () => exportAll().catch((e) => toast("Не успях да сваля архива.")));
   $("btnJson").addEventListener("click", exportJson);
   $("btnReset").addEventListener("click", () => resetCurrent());
+  $("btnFontMinus").addEventListener("click", () => nudgeFont(-FS_STEP));
+  $("btnFontPlus").addEventListener("click", () => nudgeFont(FS_STEP));
+  $("btnFontMinus2").addEventListener("click", () => nudgeFont(-FS_STEP));
+  $("btnFontPlus2").addEventListener("click", () => nudgeFont(FS_STEP));
+  $("fontSlider").addEventListener("input", (e) => setFontSize(Number(e.target.value)));
+  $("storySelect").addEventListener("change", (e) => switchStory(e.target.value));
+  $("sceneSelect").addEventListener("change", (e) => switchScene(e.target.value));
   $("btnCloseEdit").addEventListener("click", () => closeInspector(true));
   kindSelect.addEventListener("change", () => applyKind(kindSelect.value));
   textInput.addEventListener("input", () => {
@@ -928,9 +1195,11 @@ function bind() {
   handlesEl.addEventListener("pointerdown", onPointerDown);
 
   window.addEventListener("keydown", (e) => {
-    if (e.target === textInput || e.target === speakerInput) return;
+    if (e.target === textInput || e.target === speakerInput || e.target === $("fontSlider")) return;
     if (e.key === "ArrowLeft") { e.preventDefault(); showPanel(current - 1); }
     if (e.key === "ArrowRight") { e.preventDefault(); showPanel(current + 1); }
+    if ((e.key === "+" || e.key === "=") && selectedId) { e.preventDefault(); nudgeFont(FS_STEP); }
+    if ((e.key === "-" || e.key === "_") && selectedId) { e.preventDefault(); nudgeFont(-FS_STEP); }
     if ((e.key === "Backspace" || e.key === "Delete") && selectedId) {
       e.preventDefault();
       deleteSelected();
@@ -963,7 +1232,21 @@ function bind() {
   window.addEventListener("resize", () => placeHandles());
 }
 
+function restoreContext() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return;
+    const saved = JSON.parse(raw);
+    if (saved.storyId && stories().some((s) => s.id === saved.storyId)) storyId = saved.storyId;
+    if (saved.sceneId && story().scenes.some((s) => s.id === saved.sceneId)) sceneId = saved.sceneId;
+    const n = panelCount();
+    if (Number.isInteger(saved.current) && saved.current >= 0 && saved.current < n) current = saved.current;
+  } catch (e) { /* ignore */ }
+}
+
 async function init() {
+  restoreContext();
+  fillContextSelects();
   buildThumbs();
   bind();
   showPanel(0, { skipScroll: true });
@@ -974,4 +1257,18 @@ async function init() {
 
 init();
 
-window.__editor = { getState: () => state, getCurrent: () => current, getSelected: () => selectedId, balloons };
+window.__editor = {
+  getState: () => state(),
+  getStateByScene: () => stateByScene,
+  getCurrent: () => current,
+  getSelected: () => selectedId,
+  balloons,
+  scenePrefix,
+  panelFileName,
+  positionsPayload,
+  fontSizeOf,
+  setFontSize,
+  shareCurrent,
+  shareAll,
+  shareOrDownload,
+};
