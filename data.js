@@ -1706,6 +1706,1132 @@ window.EDITOR_DEFAULTS = {
           }
         }
       ]
+    },
+    {
+      "id": "ist4",
+      "number": 4,
+      "title": "История 4",
+      "scenes": [
+        {
+          "id": "sc1",
+          "number": 1,
+          "title": "Сцена 1 · скици",
+          "prefix": "ist4_sc1",
+          "panels": [
+            {
+              "id": "k01",
+              "number": 1,
+              "file": "ist4_sc1_sk01.png",
+              "image": "panels/ist4_sc1/k01.webp",
+              "thumb": "thumbs/ist4_sc1/k01.jpg"
+            },
+            {
+              "id": "k02",
+              "number": 2,
+              "file": "ist4_sc1_sk02.png",
+              "image": "panels/ist4_sc1/k02.webp",
+              "thumb": "thumbs/ist4_sc1/k02.jpg"
+            },
+            {
+              "id": "k03",
+              "number": 3,
+              "file": "ist4_sc1_sk03.png",
+              "image": "panels/ist4_sc1/k03.webp",
+              "thumb": "thumbs/ist4_sc1/k03.jpg"
+            },
+            {
+              "id": "k04",
+              "number": 4,
+              "file": "ist4_sc1_sk04.png",
+              "image": "panels/ist4_sc1/k04.webp",
+              "thumb": "thumbs/ist4_sc1/k04.jpg"
+            },
+            {
+              "id": "k05",
+              "number": 5,
+              "file": "ist4_sc1_sk05.png",
+              "image": "panels/ist4_sc1/k05.webp",
+              "thumb": "thumbs/ist4_sc1/k05.jpg"
+            },
+            {
+              "id": "k06",
+              "number": 6,
+              "file": "ist4_sc1_sk06.png",
+              "image": "panels/ist4_sc1/k06.webp",
+              "thumb": "thumbs/ist4_sc1/k06.jpg"
+            },
+            {
+              "id": "k07",
+              "number": 7,
+              "file": "ist4_sc1_sk07.png",
+              "image": "panels/ist4_sc1/k07.webp",
+              "thumb": "thumbs/ist4_sc1/k07.jpg"
+            },
+            {
+              "id": "k08",
+              "number": 8,
+              "file": "ist4_sc1_sk08.png",
+              "image": "panels/ist4_sc1/k08.webp",
+              "thumb": "thumbs/ist4_sc1/k08.jpg"
+            }
+          ],
+          "balloons": {
+            "k01": [
+              {
+                "id": "v1",
+                "speaker": "Васил",
+                "text": "До Бургас сме преди залез.\nГледай как върви, Филипе!",
+                "box": [
+                  8.0,
+                  4.0,
+                  685.0,
+                  156.3
+                ],
+                "tail": [
+                  313.0,
+                  175.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "v2"
+              },
+              {
+                "id": "v2",
+                "speaker": "Васил",
+                "text": "Натягай шкота.",
+                "box": [
+                  715.0,
+                  50.0,
+                  1118.8,
+                  146.2
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "v1"
+              }
+            ],
+            "k02": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Василе, пред носа!\nЗавий!",
+                "box": [
+                  650.0,
+                  8.0,
+                  1128.9,
+                  160.3
+                ],
+                "tail": [
+                  634.2,
+                  151.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k03": [
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Какво беше това?!",
+                "box": [
+                  20.0,
+                  8.0,
+                  492.9,
+                  104.2
+                ],
+                "tail": [
+                  289.4,
+                  123.4
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k04": [
+              {
+                "id": "v1",
+                "speaker": "Васил",
+                "text": "Греда. Огромна греда.",
+                "box": [
+                  8.0,
+                  4.0,
+                  568.3,
+                  100.2
+                ],
+                "tail": [
+                  297.8,
+                  111.4
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Не може да я извадиш,\nмного е голяма.",
+                "box": [
+                  580.0,
+                  8.0,
+                  1162.5,
+                  160.3
+                ],
+                "tail": [
+                  572.6,
+                  152.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v2",
+                "speaker": "Васил",
+                "text": "И някой друг ще я удари\nи ще си повреди нещо.",
+                "box": [
+                  8.0,
+                  520.0,
+                  613.7,
+                  672.3
+                ],
+                "tail": [
+                  288.6,
+                  466.6
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k05": [
+              {
+                "id": "v1",
+                "speaker": "Васил",
+                "text": "Трябва да предупредим\nкапитана на пристанището.",
+                "box": [
+                  8.0,
+                  2.0,
+                  685.6,
+                  146.3
+                ],
+                "tail": [
+                  356.4,
+                  183.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Е, тоя големия кораб\nще се обади.",
+                "box": [
+                  700.0,
+                  2.0,
+                  1225.6,
+                  146.3
+                ],
+                "tail": [
+                  917.1,
+                  183.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v2",
+                "speaker": "Васил",
+                "text": "Така си мисли всеки. А\nвсеки е длъжен да докладва\nпрепятствието във водата.",
+                "box": [
+                  30.0,
+                  468.0,
+                  741.7,
+                  676.5
+                ],
+                "tail": [
+                  337.2,
+                  417.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k06": [
+              {
+                "id": "v1",
+                "speaker": "Васил",
+                "text": "Капитан на пристанището,\nтук яхта на Васил.",
+                "box": [
+                  545.0,
+                  2.0,
+                  1198.4,
+                  154.3
+                ],
+                "tail": [
+                  545.0,
+                  141.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "v2"
+              },
+              {
+                "id": "v2",
+                "speaker": "Васил",
+                "text": "Северно от Емине, на\nтрасето плава греда.",
+                "box": [
+                  560.0,
+                  158.0,
+                  1096.6,
+                  310.3
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "v1"
+              },
+              {
+                "id": "c",
+                "speaker": "Капитан на пристанището (радио)",
+                "text": "Прието. Корабите\nна трасето ще бъдат\nпредупредени.",
+                "box": [
+                  770.0,
+                  444.0,
+                  1295.1,
+                  652.5
+                ],
+                "tail": [
+                  973.0,
+                  409.6
+                ],
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": true
+              }
+            ],
+            "k07": [
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Съобщих. Сега направо\nкъм Бургас.",
+                "box": [
+                  240.0,
+                  8.0,
+                  827.7,
+                  160.3
+                ],
+                "tail": [
+                  425.2,
+                  178.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Василе, щурвалът се\nвърти на празно!",
+                "box": [
+                  770.0,
+                  115.0,
+                  1295.7,
+                  267.3
+                ],
+                "tail": [
+                  749.3,
+                  258.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k08": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Рулът го няма, Василе.\nА слънцето слиза.",
+                "box": [
+                  455.0,
+                  8.0,
+                  1026.5,
+                  160.3
+                ],
+                "tail": [
+                  437.1,
+                  84.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Спокойно. Знам\nкого да викнем.",
+                "box": [
+                  720.0,
+                  160.0,
+                  1138.5,
+                  312.3
+                ],
+                "tail": [
+                  795.8,
+                  344.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "sc2",
+          "number": 2,
+          "title": "Сцена 2 · скици",
+          "prefix": "ist4_sc2",
+          "panels": [
+            {
+              "id": "k01",
+              "number": 1,
+              "file": "ist4_sc2_sk01.png",
+              "image": "panels/ist4_sc2/k01.webp",
+              "thumb": "thumbs/ist4_sc2/k01.jpg"
+            },
+            {
+              "id": "k02",
+              "number": 2,
+              "file": "ist4_sc2_sk02.png",
+              "image": "panels/ist4_sc2/k02.webp",
+              "thumb": "thumbs/ist4_sc2/k02.jpg"
+            },
+            {
+              "id": "k03",
+              "number": 3,
+              "file": "ist4_sc2_sk03.png",
+              "image": "panels/ist4_sc2/k03.webp",
+              "thumb": "thumbs/ist4_sc2/k03.jpg"
+            },
+            {
+              "id": "k04",
+              "number": 4,
+              "file": "ist4_sc2_sk04.png",
+              "image": "panels/ist4_sc2/k04.webp",
+              "thumb": "thumbs/ist4_sc2/k04.jpg"
+            },
+            {
+              "id": "k05",
+              "number": 5,
+              "file": "ist4_sc2_sk05.png",
+              "image": "panels/ist4_sc2/k05.webp",
+              "thumb": "thumbs/ist4_sc2/k05.jpg"
+            },
+            {
+              "id": "k06",
+              "number": 6,
+              "file": "ist4_sc2_sk06.png",
+              "image": "panels/ist4_sc2/k06.webp",
+              "thumb": "thumbs/ist4_sc2/k06.jpg"
+            },
+            {
+              "id": "k07",
+              "number": 7,
+              "file": "ist4_sc2_sk07.png",
+              "image": "panels/ist4_sc2/k07.webp",
+              "thumb": "thumbs/ist4_sc2/k07.jpg"
+            },
+            {
+              "id": "k08",
+              "number": 8,
+              "file": "ist4_sc2_sk08.png",
+              "image": "panels/ist4_sc2/k08.webp",
+              "thumb": "thumbs/ist4_sc2/k08.jpg"
+            }
+          ],
+          "balloons": {
+            "k01": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Е, кого точно викаме,\nВасиле?",
+                "box": [
+                  650.0,
+                  30.0,
+                  1189.3,
+                  182.3
+                ],
+                "tail": [
+                  690.1,
+                  195.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k02": [
+              {
+                "id": "v1",
+                "speaker": "Васил",
+                "text": "Варна, естествено. Северно от\nнос Емине е дирекция Варна,",
+                "box": [
+                  8.0,
+                  2.0,
+                  752.0,
+                  146.3
+                ],
+                "tail": [
+                  417.2,
+                  178.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "v2"
+              },
+              {
+                "id": "v2",
+                "speaker": "Васил",
+                "text": "южно от нос Емине\nдо Турция —\nдирекция Бургас.",
+                "box": [
+                  800.0,
+                  2.0,
+                  1292.4,
+                  202.5
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "v1"
+              }
+            ],
+            "k03": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Марио е във Варна.\nДа му звънна — Варна\nе по-близо до Емине.",
+                "box": [
+                  8.0,
+                  2.0,
+                  561.4,
+                  210.5
+                ],
+                "tail": [
+                  405.5,
+                  229.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Какво ще ни помогне Марио?",
+                "box": [
+                  600.0,
+                  10.0,
+                  1317.2,
+                  106.2
+                ],
+                "tail": [
+                  878.9,
+                  146.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k04": [
+              {
+                "id": "f1",
+                "speaker": "Филип",
+                "text": "Чакай, тук пише, че\nбезопасността на",
+                "box": [
+                  8.0,
+                  2.0,
+                  508.8,
+                  146.3
+                ],
+                "tail": [
+                  335.3,
+                  158.8
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "f2"
+              },
+              {
+                "id": "f2",
+                "speaker": "Филип",
+                "text": "корабоплаването е работа\nна Изпълнителна агенция",
+                "box": [
+                  538.8,
+                  2.0,
+                  1187.0,
+                  146.3
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "f1"
+              },
+              {
+                "id": "f3",
+                "speaker": "Филип",
+                "text": "Морска администрация.\nБургас и Варна са само\nнейни дирекции.",
+                "box": [
+                  8.0,
+                  512.0,
+                  614.4,
+                  720.5
+                ],
+                "tail": [
+                  340.4,
+                  468.6
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Добре де, Агенцията.\nПак на Варна ще звъня.\nТя е най-близо.",
+                "box": [
+                  695.0,
+                  512.0,
+                  1287.8,
+                  720.5
+                ],
+                "tail": [
+                  927.0,
+                  463.8
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k05": [
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Ало, Варна, помагай!",
+                "box": [
+                  545.0,
+                  10.0,
+                  1070.7,
+                  106.2
+                ],
+                "tail": [
+                  606.5,
+                  119.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "d",
+                "speaker": "Дежурен (радио)",
+                "text": "Приех ви. Само че\nкатер от нас\nняма да дойде.",
+                "box": [
+                  700.0,
+                  430.0,
+                  1167.7,
+                  638.5
+                ],
+                "tail": [
+                  953.3,
+                  403.6
+                ],
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": true
+              }
+            ],
+            "k06": [
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Как така няма\nда дойде?! Ние сме\nсеверно от Емине,\nвъв вашия район!",
+                "box": [
+                  760.0,
+                  2.0,
+                  1256.5,
+                  266.6
+                ],
+                "tail": [
+                  716.6,
+                  76.7
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "d",
+                "speaker": "Дежурен (радио)",
+                "text": "Цялата спасителна\nдейност я ръководи\nГлавна дирекция\n‚Аварийно спасителна\nдейност‘. Тях викам.",
+                "box": [
+                  750.0,
+                  410.0,
+                  1302.6,
+                  718.8
+                ],
+                "tail": [
+                  966.1,
+                  394.9
+                ],
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": true
+              }
+            ],
+            "k07": [
+              {
+                "id": "d",
+                "speaker": "Дежурен (радио)",
+                "text": "Предадох всичко.\nОстанете на връзка.",
+                "box": [
+                  770.0,
+                  8.0,
+                  1284.3,
+                  160.3
+                ],
+                "tail": [
+                  990.8,
+                  212.3
+                ],
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": true
+              }
+            ],
+            "k08": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Василе, под\nпода има вода.\nМного вода.",
+                "box": [
+                  445.0,
+                  8.0,
+                  843.2,
+                  216.5
+                ],
+                "tail": [
+                  436.2,
+                  164.7
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Дръж\nпомпата.",
+                "box": [
+                  1010.0,
+                  8.0,
+                  1273.1,
+                  160.3
+                ],
+                "tail": [
+                  1008.3,
+                  99.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "sc3",
+          "number": 3,
+          "title": "Сцена 3 · скици",
+          "prefix": "ist4_sc3",
+          "panels": [
+            {
+              "id": "k01",
+              "number": 1,
+              "file": "ist4_sc3_sk01.png",
+              "image": "panels/ist4_sc3/k01.webp",
+              "thumb": "thumbs/ist4_sc3/k01.jpg"
+            },
+            {
+              "id": "k02",
+              "number": 2,
+              "file": "ist4_sc3_sk02.png",
+              "image": "panels/ist4_sc3/k02.webp",
+              "thumb": "thumbs/ist4_sc3/k02.jpg"
+            },
+            {
+              "id": "k03",
+              "number": 3,
+              "file": "ist4_sc3_sk03.png",
+              "image": "panels/ist4_sc3/k03.webp",
+              "thumb": "thumbs/ist4_sc3/k03.jpg"
+            },
+            {
+              "id": "k04",
+              "number": 4,
+              "file": "ist4_sc3_sk04.png",
+              "image": "panels/ist4_sc3/k04.webp",
+              "thumb": "thumbs/ist4_sc3/k04.jpg"
+            },
+            {
+              "id": "k05",
+              "number": 5,
+              "file": "ist4_sc3_sk05.png",
+              "image": "panels/ist4_sc3/k05.webp",
+              "thumb": "thumbs/ist4_sc3/k05.jpg"
+            },
+            {
+              "id": "k06",
+              "number": 6,
+              "file": "ist4_sc3_sk06.png",
+              "image": "panels/ist4_sc3/k06.webp",
+              "thumb": "thumbs/ist4_sc3/k06.jpg"
+            },
+            {
+              "id": "k07",
+              "number": 7,
+              "file": "ist4_sc3_sk07.png",
+              "image": "panels/ist4_sc3/k07.webp",
+              "thumb": "thumbs/ist4_sc3/k07.jpg"
+            },
+            {
+              "id": "k08",
+              "number": 8,
+              "file": "ist4_sc3_sk08.png",
+              "image": "panels/ist4_sc3/k08.webp",
+              "thumb": "thumbs/ist4_sc3/k08.jpg"
+            }
+          ],
+          "balloons": {
+            "k01": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Не чакай катера. Викай на\nканал шестнайсет сега.",
+                "box": [
+                  8.0,
+                  6.0,
+                  655.4,
+                  158.3
+                ],
+                "tail": [
+                  373.7,
+                  167.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Дай станцията.",
+                "box": [
+                  880.0,
+                  12.0,
+                  1283.2,
+                  108.2
+                ],
+                "tail": [
+                  1002.0,
+                  145.4
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k02": [
+              {
+                "id": "v1",
+                "speaker": "Васил",
+                "text": "Мейдей, мейдей, мейдей!",
+                "box": [
+                  570.0,
+                  2.0,
+                  1205.6,
+                  98.2
+                ],
+                "tail": [
+                  590.5,
+                  99.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "v2"
+              },
+              {
+                "id": "v2",
+                "speaker": "Васил",
+                "text": "Яхта на Васил, потъваме\nсеверно от Емине! Двама\nсме на борда!",
+                "box": [
+                  630.0,
+                  104.0,
+                  1256.5,
+                  312.5
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "v1"
+              }
+            ],
+            "k03": [
+              {
+                "id": "r",
+                "speaker": "Радио",
+                "text": "Луда по тебе, дори когато…",
+                "box": [
+                  500.0,
+                  4.0,
+                  1173.6,
+                  88.2
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": false
+              },
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Кой пее по\nканала?!",
+                "box": [
+                  860.0,
+                  104.0,
+                  1156.6,
+                  256.3
+                ],
+                "tail": [
+                  851.2,
+                  175.5
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k04": [
+              {
+                "id": "p",
+                "speaker": "Пияният",
+                "text": "Слушайте, слушайте!\nТази вечер целият\nканал е мой!",
+                "box": [
+                  730.0,
+                  6.0,
+                  1258.9,
+                  214.5
+                ],
+                "tail": [
+                  730.2,
+                  201.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k05": [
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Мейдей! Потъваме,\nчувате ли ни?!",
+                "box": [
+                  510.0,
+                  2.0,
+                  1007.3,
+                  154.3
+                ],
+                "tail": [
+                  644.7,
+                  170.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "r",
+                "speaker": "Радио",
+                "text": "…ми тровиш със\nлъжи душата.",
+                "box": [
+                  880.0,
+                  118.0,
+                  1308.1,
+                  270.3
+                ],
+                "tail": [
+                  1002.4,
+                  312.3
+                ],
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": true
+              },
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Докато той\nпее, никой не\nни чува!",
+                "box": [
+                  8.0,
+                  505.0,
+                  365.5,
+                  713.5
+                ],
+                "tail": [
+                  238.2,
+                  455.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k06": [
+              {
+                "id": "c1",
+                "speaker": "Капитан на пристанището (радио)",
+                "text": "Моторна лодка на канала,\nтук Капитан на пристанището.",
+                "box": [
+                  540.0,
+                  2.0,
+                  1282.7,
+                  142.3
+                ],
+                "tail": [
+                  547.6,
+                  125.2
+                ],
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": true,
+                "join": "c2"
+              },
+              {
+                "id": "c2",
+                "speaker": "Капитан на пристанището (радио)",
+                "text": "Прекратете предаването и\nосвободете канала.\nТова е разпореждане.",
+                "box": [
+                  660.0,
+                  156.0,
+                  1313.4,
+                  352.5
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": false,
+                "join": "c1"
+              },
+              {
+                "id": "p",
+                "speaker": "Пияният",
+                "text": "А? Кой ми говори?\nОстави ме, пея си!\nЛа-ла-ла…",
+                "box": [
+                  780.0,
+                  395.0,
+                  1250.7,
+                  603.5
+                ],
+                "tail": [
+                  742.3,
+                  441.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k07": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Радиото угасна! Водата\nстигна акумулаторите!",
+                "box": [
+                  700.0,
+                  2.0,
+                  1285.7,
+                  142.3
+                ],
+                "tail": [
+                  953.2,
+                  171.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Скоро трябва да дойдат.\nДавай да пускаме сала.",
+                "box": [
+                  200.0,
+                  560.0,
+                  817.1,
+                  712.3
+                ],
+                "tail": [
+                  442.9,
+                  512.6
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k08": [
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Ако изцяло потъне,\nсе качваме в сала.",
+                "box": [
+                  380.0,
+                  2.0,
+                  876.6,
+                  154.3
+                ],
+                "tail": [
+                  552.9,
+                  199.8
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ]
+          }
+        }
+      ]
     }
   ]
 };
