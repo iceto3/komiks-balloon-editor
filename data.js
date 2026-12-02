@@ -3966,6 +3966,1852 @@ window.EDITOR_DEFAULTS = {
           }
         }
       ]
+    },
+    {
+      "id": "ist5",
+      "number": 5,
+      "title": "История 5 – Гориво, боклук и глоби",
+      "scenes": [
+        {
+          "id": "sc1",
+          "number": 1,
+          "title": "Сцена 1",
+          "prefix": "ist5_sc1",
+          "panels": [
+            {
+              "id": "k01",
+              "number": 1,
+              "file": "ist5_sc1_k01.png",
+              "image": "panels/ist5_sc1/k01.webp",
+              "thumb": "thumbs/ist5_sc1/k01.jpg"
+            },
+            {
+              "id": "k02",
+              "number": 2,
+              "file": "ist5_sc1_k02.png",
+              "image": "panels/ist5_sc1/k02.webp",
+              "thumb": "thumbs/ist5_sc1/k02.jpg"
+            },
+            {
+              "id": "k03",
+              "number": 3,
+              "file": "ist5_sc1_k03.png",
+              "image": "panels/ist5_sc1/k03.webp",
+              "thumb": "thumbs/ist5_sc1/k03.jpg"
+            },
+            {
+              "id": "k04",
+              "number": 4,
+              "file": "ist5_sc1_k04.png",
+              "image": "panels/ist5_sc1/k04.webp",
+              "thumb": "thumbs/ist5_sc1/k04.jpg"
+            },
+            {
+              "id": "k05",
+              "number": 5,
+              "file": "ist5_sc1_k05.png",
+              "image": "panels/ist5_sc1/k05.webp",
+              "thumb": "thumbs/ist5_sc1/k05.jpg"
+            },
+            {
+              "id": "k06",
+              "number": 6,
+              "file": "ist5_sc1_k06.png",
+              "image": "panels/ist5_sc1/k06.webp",
+              "thumb": "thumbs/ist5_sc1/k06.jpg"
+            },
+            {
+              "id": "k07",
+              "number": 7,
+              "file": "ist5_sc1_k07.png",
+              "image": "panels/ist5_sc1/k07.webp",
+              "thumb": "thumbs/ist5_sc1/k07.jpg"
+            },
+            {
+              "id": "k08",
+              "number": 8,
+              "file": "ist5_sc1_k08.png",
+              "image": "panels/ist5_sc1/k08.webp",
+              "thumb": "thumbs/ist5_sc1/k08.jpg"
+            },
+            {
+              "id": "k09",
+              "number": 9,
+              "file": "ist5_sc1_k09.png",
+              "image": "panels/ist5_sc1/k09.webp",
+              "thumb": "thumbs/ist5_sc1/k09.jpg"
+            }
+          ],
+          "balloons": {
+            "k01": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Пет минути вече го\nчакаме.",
+                "box": [
+                  260.0,
+                  90.0,
+                  749.3,
+                  242.3
+                ],
+                "tail": [
+                  710.9,
+                  247.4
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "f2",
+                "speaker": "Филип",
+                "text": "Той да не е заспал\nна колонката?",
+                "box": [
+                  770.0,
+                  90.0,
+                  1238.6,
+                  242.3
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "f"
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Хайде де, морето\nняма да избяга.",
+                "box": [
+                  810.0,
+                  460.0,
+                  1261.6,
+                  612.3
+                ],
+                "tail": [
+                  1067.7,
+                  407.5
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k02": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Василе,\nвиж му\nустата.",
+                "box": [
+                  1020.0,
+                  0.0,
+                  1250.4,
+                  208.5
+                ],
+                "tail": [
+                  1135.2,
+                  217.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Цигара.\nНад\nгоривото.",
+                "box": [
+                  700.0,
+                  0.0,
+                  975.3,
+                  208.5
+                ],
+                "tail": [
+                  920.7,
+                  214.4
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k03": [
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Ей, приятел! Вече е\nдо гърлото!",
+                "box": [
+                  370.0,
+                  0.0,
+                  857.4,
+                  152.3
+                ],
+                "tail": [
+                  371.2,
+                  126.6
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "o",
+                "speaker": "Собственикът",
+                "text": "Само си спира,\nкато се напълни.\nНе ми обяснявай.",
+                "box": [
+                  710.0,
+                  260.0,
+                  1163.3,
+                  468.5
+                ],
+                "tail": [
+                  936.6,
+                  227.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k04": [
+              {
+                "id": "o",
+                "speaker": "Собственикът",
+                "text": "Е, това пък\nоткъде…",
+                "box": [
+                  350.0,
+                  0.0,
+                  658.0,
+                  152.3
+                ],
+                "tail": [
+                  343.4,
+                  89.8
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Спри колонката!\nСпри я!",
+                "box": [
+                  850.0,
+                  0.0,
+                  1275.9,
+                  152.3
+                ],
+                "tail": [
+                  847.4,
+                  94.8
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k05": [
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Махни цигарата от\nгазьола!",
+                "box": [
+                  0.0,
+                  10.0,
+                  475.4,
+                  162.3
+                ],
+                "tail": [
+                  281.2,
+                  169.7
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v2",
+                "speaker": "Васил",
+                "text": "Далеч!",
+                "box": [
+                  60.0,
+                  180.0,
+                  271.4,
+                  276.2
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "v"
+              },
+              {
+                "id": "o",
+                "speaker": "Собственикът",
+                "text": "Добре, добре,\nдръж си нервите.",
+                "box": [
+                  500.0,
+                  10.0,
+                  954.7,
+                  162.3
+                ],
+                "tail": [
+                  912.4,
+                  167.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k06": [
+              {
+                "id": "i",
+                "speaker": "Инспекторката",
+                "text": "Кой пуши на\nколонката?",
+                "box": [
+                  0.0,
+                  80.0,
+                  332.8,
+                  232.3
+                ],
+                "tail": [
+                  302.3,
+                  236.6
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Той. И преля.",
+                "box": [
+                  360.0,
+                  130.0,
+                  714.5,
+                  226.2
+                ],
+                "tail": [
+                  657.5,
+                  233.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k07": [
+              {
+                "id": "i",
+                "speaker": "Инспекторката",
+                "text": "Най-опасно е запълването\nна резервоарите. Тогава\nпрелива.",
+                "box": [
+                  0.0,
+                  10.0,
+                  652.9,
+                  218.5
+                ],
+                "tail": [
+                  326.4,
+                  225.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "i2",
+                "speaker": "Инспекторката",
+                "text": "А ти си стоял с цигара и\nтелефон.",
+                "box": [
+                  670.0,
+                  0.0,
+                  1265.0,
+                  152.3
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "i"
+              },
+              {
+                "id": "o",
+                "speaker": "Собственикът",
+                "text": "Една цигара беше.",
+                "box": [
+                  800.0,
+                  350.0,
+                  1273.4,
+                  446.2
+                ],
+                "tail": [
+                  958.4,
+                  342.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k08": [
+              {
+                "id": "i",
+                "speaker": "Инспекторката",
+                "text": "За пожарната безопасност — от\nпетстотин до пет хиляди лева.",
+                "box": [
+                  0.0,
+                  20.0,
+                  769.6,
+                  172.3
+                ],
+                "tail": [
+                  521.4,
+                  204.5
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "o",
+                "speaker": "Собственикът",
+                "text": "Пет хиляди?! За\nедна цигара?",
+                "box": [
+                  0.0,
+                  320.0,
+                  416.4,
+                  472.3
+                ],
+                "tail": [
+                  208.2,
+                  315.4
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "i2",
+                "speaker": "Инспекторката",
+                "text": "За цигара над\nразлято гориво.",
+                "box": [
+                  820.0,
+                  0.0,
+                  1236.1,
+                  152.3
+                ],
+                "tail": [
+                  857.4,
+                  174.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k09": [
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Филипе, виж какво\nправи с маркуча.",
+                "box": [
+                  440.0,
+                  20.0,
+                  930.8,
+                  172.3
+                ],
+                "tail": [
+                  685.4,
+                  181.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Мие палубата.\nПраво в морето.",
+                "box": [
+                  140.0,
+                  450.0,
+                  565.3,
+                  602.3
+                ],
+                "tail": [
+                  352.7,
+                  395.8
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "sc2",
+          "number": 2,
+          "title": "Сцена 2",
+          "prefix": "ist5_sc2",
+          "panels": [
+            {
+              "id": "k01",
+              "number": 1,
+              "file": "ist5_sc2_k01.png",
+              "image": "panels/ist5_sc2/k01.webp",
+              "thumb": "thumbs/ist5_sc2/k01.jpg"
+            },
+            {
+              "id": "k02",
+              "number": 2,
+              "file": "ist5_sc2_k02.png",
+              "image": "panels/ist5_sc2/k02.webp",
+              "thumb": "thumbs/ist5_sc2/k02.jpg"
+            },
+            {
+              "id": "k03",
+              "number": 3,
+              "file": "ist5_sc2_k03.png",
+              "image": "panels/ist5_sc2/k03.webp",
+              "thumb": "thumbs/ist5_sc2/k03.jpg"
+            },
+            {
+              "id": "k04",
+              "number": 4,
+              "file": "ist5_sc2_k04.png",
+              "image": "panels/ist5_sc2/k04.webp",
+              "thumb": "thumbs/ist5_sc2/k04.jpg"
+            },
+            {
+              "id": "k05",
+              "number": 5,
+              "file": "ist5_sc2_k05.png",
+              "image": "panels/ist5_sc2/k05.webp",
+              "thumb": "thumbs/ist5_sc2/k05.jpg"
+            },
+            {
+              "id": "k06",
+              "number": 6,
+              "file": "ist5_sc2_k06.png",
+              "image": "panels/ist5_sc2/k06.webp",
+              "thumb": "thumbs/ist5_sc2/k06.jpg"
+            },
+            {
+              "id": "k07",
+              "number": 7,
+              "file": "ist5_sc2_k07.png",
+              "image": "panels/ist5_sc2/k07.webp",
+              "thumb": "thumbs/ist5_sc2/k07.jpg"
+            },
+            {
+              "id": "k08",
+              "number": 8,
+              "file": "ist5_sc2_k08.png",
+              "image": "panels/ist5_sc2/k08.webp",
+              "thumb": "thumbs/ist5_sc2/k08.jpg"
+            },
+            {
+              "id": "k09",
+              "number": 9,
+              "file": "ist5_sc2_k09.png",
+              "image": "panels/ist5_sc2/k09.webp",
+              "thumb": "thumbs/ist5_sc2/k09.jpg"
+            },
+            {
+              "id": "k10",
+              "number": 10,
+              "file": "ist5_sc2_k10.png",
+              "image": "panels/ist5_sc2/k10.webp",
+              "thumb": "thumbs/ist5_sc2/k10.jpg"
+            }
+          ],
+          "balloons": {
+            "k01": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Тая дъга по водата е от неговия газьол.",
+                "box": [
+                  330.0,
+                  10.0,
+                  1275.7,
+                  84.2
+                ],
+                "tail": [
+                  907.3,
+                  113.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Целия, дето преля.",
+                "box": [
+                  390.0,
+                  200.0,
+                  878.1,
+                  274.2
+                ],
+                "tail": [
+                  806.7,
+                  192.4
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k02": [
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Спри го това! Газьол е, не вода!",
+                "box": [
+                  60.0,
+                  10.0,
+                  822.2,
+                  84.2
+                ],
+                "tail": [
+                  441.1,
+                  140.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "o",
+                "speaker": "Собственикът",
+                "text": "Една кофа е. Морето е голямо.",
+                "box": [
+                  40.0,
+                  110.0,
+                  786.7,
+                  184.2
+                ],
+                "tail": [
+                  796.5,
+                  147.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k03": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Стигна до нас.\nЦелият ни борд е в\nгазьол.",
+                "box": [
+                  640.0,
+                  410.0,
+                  1126.1,
+                  618.5
+                ],
+                "tail": [
+                  762.9,
+                  371.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k04": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Василе, сега пък\nтрюма си\nизпомпва.",
+                "box": [
+                  320.0,
+                  140.0,
+                  752.9,
+                  348.5
+                ],
+                "tail": [
+                  462.4,
+                  354.0
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Тая черна гадост\nще стои тук цяла\nседмица.",
+                "box": [
+                  510.0,
+                  370.0,
+                  955.9,
+                  578.5
+                ],
+                "tail": [
+                  463.4,
+                  451.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k05": [
+              {
+                "id": "v",
+                "speaker": "Васил (радио)",
+                "text": "Капитан на\nпристанището,\nтук ЦЕЦА от\nгоривния кей.",
+                "box": [
+                  378.0,
+                  0.0,
+                  772.6,
+                  264.6
+                ],
+                "tail": [
+                  359.9,
+                  132.3
+                ],
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": true
+              },
+              {
+                "id": "v2",
+                "speaker": "Васил (радио)",
+                "text": "Катамаран изпуска\nгазьол и мазна смес\nвъв водата.",
+                "box": [
+                  420.0,
+                  275.0,
+                  935.2,
+                  483.5
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": false,
+                "join": "v"
+              },
+              {
+                "id": "v3",
+                "speaker": "Васил (радио)",
+                "text": "Нужен е инспектор.",
+                "box": [
+                  425.0,
+                  490.0,
+                  929.2,
+                  586.2
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": false,
+                "join": "v2"
+              },
+              {
+                "id": "k",
+                "speaker": "Капитан на пристанището (радио)",
+                "text": "Приех.\nИнспекторката\nе на кея. Идва.",
+                "box": [
+                  925.0,
+                  500.0,
+                  1322.3,
+                  708.5
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "radio",
+                "hasTail": false
+              }
+            ],
+            "k06": [
+              {
+                "id": "o",
+                "speaker": "Собственикът",
+                "text": "На кого говориш, бе?",
+                "box": [
+                  600.0,
+                  0.0,
+                  1129.3,
+                  74.2
+                ],
+                "tail": [
+                  995.8,
+                  79.5
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "На когото трябва.",
+                "box": [
+                  270.0,
+                  100.0,
+                  727.8,
+                  174.2
+                ],
+                "tail": [
+                  269.2,
+                  137.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k07": [
+              {
+                "id": "i",
+                "speaker": "Инспекторката",
+                "text": "Газьол, бензин, масло — в\nморето не се разрешава.",
+                "box": [
+                  420.0,
+                  420.0,
+                  1058.3,
+                  572.3
+                ],
+                "tail": [
+                  501.5,
+                  405.7
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "i2",
+                "speaker": "Инспекторката",
+                "text": "А тая дъга е твоята.",
+                "box": [
+                  420.0,
+                  590.0,
+                  931.3,
+                  686.2
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "i"
+              }
+            ],
+            "k08": [
+              {
+                "id": "i",
+                "speaker": "Инспекторката",
+                "text": "И утайката от трюма\nсъщо. Нефтените\nотпадъци в морето не се\nразрешават.",
+                "box": [
+                  0.0,
+                  60.0,
+                  614.7,
+                  324.6
+                ],
+                "tail": [
+                  358.4,
+                  327.5
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "i2",
+                "speaker": "Инспекторката",
+                "text": "Затвори помпата. Сега.",
+                "box": [
+                  630.0,
+                  50.0,
+                  1215.9,
+                  146.2
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "i"
+              },
+              {
+                "id": "o",
+                "speaker": "Собственикът",
+                "text": "Добре, затварям.",
+                "box": [
+                  670.0,
+                  490.0,
+                  1121.0,
+                  586.2
+                ],
+                "tail": [
+                  911.1,
+                  435.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k09": [
+              {
+                "id": "i",
+                "speaker": "Инспекторката",
+                "text": "За допуснато\nзамърсяване на\nморската среда —",
+                "box": [
+                  270.0,
+                  10.0,
+                  732.4,
+                  218.5
+                ],
+                "tail": [
+                  501.2,
+                  271.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "i2",
+                "speaker": "Инспекторката",
+                "text": "от сто и петдесет\nхиляди до петстотин\nхиляди лева.",
+                "box": [
+                  730.0,
+                  10.0,
+                  1254.0,
+                  218.5
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "i"
+              },
+              {
+                "id": "o",
+                "speaker": "Собственикът",
+                "text": "Колко?!",
+                "box": [
+                  860.0,
+                  240.0,
+                  1090.8,
+                  336.2
+                ],
+                "tail": [
+                  854.9,
+                  288.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k10": [
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Цигарата му излезе\nевтина.",
+                "box": [
+                  270.0,
+                  60.0,
+                  770.8,
+                  212.3
+                ],
+                "tail": [
+                  731.8,
+                  216.8
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Да тръгваме,\nдокато не е\nизмислил още\nнещо.",
+                "box": [
+                  890.0,
+                  410.0,
+                  1271.7,
+                  674.6
+                ],
+                "tail": [
+                  990.6,
+                  365.4
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "sc3",
+          "number": 3,
+          "title": "Сцена 3",
+          "prefix": "ist5_sc3",
+          "panels": [
+            {
+              "id": "k01",
+              "number": 1,
+              "file": "ist5_sc3_k01.png",
+              "image": "panels/ist5_sc3/k01.webp",
+              "thumb": "thumbs/ist5_sc3/k01.jpg"
+            },
+            {
+              "id": "k02",
+              "number": 2,
+              "file": "ist5_sc3_k02.png",
+              "image": "panels/ist5_sc3/k02.webp",
+              "thumb": "thumbs/ist5_sc3/k02.jpg"
+            },
+            {
+              "id": "k03",
+              "number": 3,
+              "file": "ist5_sc3_k03.png",
+              "image": "panels/ist5_sc3/k03.webp",
+              "thumb": "thumbs/ist5_sc3/k03.jpg"
+            },
+            {
+              "id": "k04",
+              "number": 4,
+              "file": "ist5_sc3_k04.png",
+              "image": "panels/ist5_sc3/k04.webp",
+              "thumb": "thumbs/ist5_sc3/k04.jpg"
+            },
+            {
+              "id": "k05",
+              "number": 5,
+              "file": "ist5_sc3_k05.png",
+              "image": "panels/ist5_sc3/k05.webp",
+              "thumb": "thumbs/ist5_sc3/k05.jpg"
+            },
+            {
+              "id": "k06",
+              "number": 6,
+              "file": "ist5_sc3_k06.png",
+              "image": "panels/ist5_sc3/k06.webp",
+              "thumb": "thumbs/ist5_sc3/k06.jpg"
+            },
+            {
+              "id": "k07",
+              "number": 7,
+              "file": "ist5_sc3_k07.png",
+              "image": "panels/ist5_sc3/k07.webp",
+              "thumb": "thumbs/ist5_sc3/k07.jpg"
+            },
+            {
+              "id": "k08",
+              "number": 8,
+              "file": "ist5_sc3_k08.png",
+              "image": "panels/ist5_sc3/k08.webp",
+              "thumb": "thumbs/ist5_sc3/k08.jpg"
+            },
+            {
+              "id": "k09",
+              "number": 9,
+              "file": "ist5_sc3_k09.png",
+              "image": "panels/ist5_sc3/k09.webp",
+              "thumb": "thumbs/ist5_sc3/k09.jpg"
+            },
+            {
+              "id": "k10",
+              "number": 10,
+              "file": "ist5_sc3_k10.png",
+              "image": "panels/ist5_sc3/k10.webp",
+              "thumb": "thumbs/ist5_sc3/k10.jpg"
+            }
+          ],
+          "balloons": {
+            "k01": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Бутилка.\nОще една.",
+                "box": [
+                  969.0,
+                  30.0,
+                  1262.0,
+                  182.3
+                ],
+                "tail": [
+                  1043.5,
+                  203.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Следа са. Идват\nоткъм лодката.",
+                "box": [
+                  130.0,
+                  85.0,
+                  553.8,
+                  237.3
+                ],
+                "tail": [
+                  543.0,
+                  251.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k02": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Не може да бъде.\nПак той!",
+                "box": [
+                  440.0,
+                  4.0,
+                  902.8,
+                  156.3
+                ],
+                "tail": [
+                  535.8,
+                  188.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Онзи от джета.\nПуснали са го.",
+                "box": [
+                  10.0,
+                  25.0,
+                  411.3,
+                  177.3
+                ],
+                "tail": [
+                  273.3,
+                  220.4
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k03": [
+              {
+                "id": "v1",
+                "speaker": "Васил",
+                "text": "Стъкло хвърля. На дъното\nостава счупено,",
+                "box": [
+                  20.0,
+                  10.0,
+                  673.9,
+                  162.3
+                ],
+                "tail": [
+                  303.0,
+                  213.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "v2"
+              },
+              {
+                "id": "v2",
+                "speaker": "Васил",
+                "text": "а пластмасата плува.",
+                "box": [
+                  687.9,
+                  10.0,
+                  1224.8,
+                  106.2
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "v1"
+              },
+              {
+                "id": "v3",
+                "speaker": "Васил",
+                "text": "Рибарите ще го\nдърпат с мрежите.",
+                "box": [
+                  20.0,
+                  178.0,
+                  505.4,
+                  330.3
+                ],
+                "tail": [
+                  234.1,
+                  383.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k04": [
+              {
+                "id": "j1",
+                "speaker": "Онзи от джета",
+                "text": "Какво зяпате?\nПет мили от брега съм.",
+                "box": [
+                  305.6,
+                  10.0,
+                  888.3,
+                  162.3
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "j2"
+              },
+              {
+                "id": "j2",
+                "speaker": "Онзи от джета",
+                "text": "Тука нищо не\nсе вижда.",
+                "box": [
+                  902.3,
+                  10.0,
+                  1262.0,
+                  162.3
+                ],
+                "tail": [
+                  1040.1,
+                  213.6
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "j1"
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Ние те виждаме.",
+                "box": [
+                  290.0,
+                  180.0,
+                  730.1,
+                  276.2
+                ],
+                "tail": [
+                  335.2,
+                  292.5
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k05": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Записах го. Пращам на\nинспекторката, с мястото.",
+                "box": [
+                  260.0,
+                  40.0,
+                  913.1,
+                  192.3
+                ],
+                "tail": [
+                  501.0,
+                  235.7
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Давай.",
+                "box": [
+                  10.0,
+                  140.0,
+                  223.0,
+                  236.2
+                ],
+                "tail": [
+                  146.4,
+                  289.4
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k06": [
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Дръж ги далеч от винта.\nЩе ни го омотаят.",
+                "box": [
+                  660.6,
+                  10.0,
+                  1272.0,
+                  162.3
+                ],
+                "tail": [
+                  699.0,
+                  166.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k07": [
+              {
+                "id": "j1",
+                "speaker": "Онзи от джета",
+                "text": "Остави ме.",
+                "box": [
+                  330.0,
+                  12.0,
+                  636.0,
+                  108.2
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "j2"
+              },
+              {
+                "id": "j2",
+                "speaker": "Онзи от джета",
+                "text": "Три дни ми мирише\nлодката от оная вечер.",
+                "box": [
+                  650.0,
+                  12.0,
+                  1225.4,
+                  164.3
+                ],
+                "tail": [
+                  840.7,
+                  205.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "j1"
+              },
+              {
+                "id": "j3",
+                "speaker": "Онзи от джета",
+                "text": "Чистя си.",
+                "box": [
+                  380.0,
+                  125.0,
+                  652.0,
+                  221.2
+                ],
+                "tail": [
+                  685.2,
+                  226.8
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k08": [
+              {
+                "id": "j",
+                "speaker": "Онзи от джета",
+                "text": "Тука е\nоткрито море.\nНа пет мили\nсъм от брега.",
+                "box": [
+                  890.5,
+                  6.0,
+                  1270.0,
+                  270.6
+                ],
+                "tail": [
+                  952.5,
+                  308.1
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "i1",
+                "speaker": "Инспекторката",
+                "text": "Пластмасовите\nбутилки в морето\nса абсолютно",
+                "box": [
+                  10.0,
+                  40.0,
+                  463.8,
+                  248.5
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "i2"
+              },
+              {
+                "id": "i2",
+                "speaker": "Инспекторката",
+                "text": "забранени. На\nвсякакво\nразстояние.",
+                "box": [
+                  477.8,
+                  40.0,
+                  854.0,
+                  248.5
+                ],
+                "tail": [
+                  517.7,
+                  279.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "i1"
+              }
+            ],
+            "k09": [
+              {
+                "id": "i1",
+                "speaker": "Инспекторката",
+                "text": "Стъклените бутилки\nв Черно море",
+                "box": [
+                  10.0,
+                  6.0,
+                  526.6,
+                  158.3
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "i2"
+              },
+              {
+                "id": "i2",
+                "speaker": "Инспекторката",
+                "text": "трябва да се сдават\nв пристанище.",
+                "box": [
+                  540.6,
+                  6.0,
+                  1050.5,
+                  158.3
+                ],
+                "tail": [
+                  677.0,
+                  194.2
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "i1"
+              },
+              {
+                "id": "i3",
+                "speaker": "Инспекторката",
+                "text": "На пет мили или\nна петдесет.",
+                "box": [
+                  10.0,
+                  166.0,
+                  433.9,
+                  318.3
+                ],
+                "tail": [
+                  299.7,
+                  363.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k10": [
+              {
+                "id": "i1",
+                "speaker": "Инспекторката",
+                "text": "За правилата за предпазване\nна морето от замърсяване —",
+                "box": [
+                  10.0,
+                  6.0,
+                  725.7,
+                  158.3
+                ],
+                "tail": [
+                  328.6,
+                  210.0
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "i2"
+              },
+              {
+                "id": "i2",
+                "speaker": "Инспекторката",
+                "text": "от десет хиляди до\nпетдесет хиляди лева.",
+                "box": [
+                  739.7,
+                  6.0,
+                  1304.8,
+                  158.3
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "i1"
+              },
+              {
+                "id": "j",
+                "speaker": "Онзи от джета",
+                "text": "Тъкмо ме пуснаха\nот ареста, бе!",
+                "box": [
+                  803.1,
+                  160.0,
+                  1270.0,
+                  312.3
+                ],
+                "tail": [
+                  957.9,
+                  352.7
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Ще го видим\nоще на кея.",
+                "box": [
+                  490.0,
+                  175.0,
+                  836.7,
+                  327.3
+                ],
+                "tail": [
+                  658.2,
+                  359.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "sc4",
+          "number": 4,
+          "title": "Сцена 4",
+          "prefix": "ist5_sc4",
+          "panels": [
+            {
+              "id": "k01",
+              "number": 1,
+              "file": "ist5_sc4_k01.png",
+              "image": "panels/ist5_sc4/k01.webp",
+              "thumb": "thumbs/ist5_sc4/k01.jpg"
+            },
+            {
+              "id": "k02",
+              "number": 2,
+              "file": "ist5_sc4_k02.png",
+              "image": "panels/ist5_sc4/k02.webp",
+              "thumb": "thumbs/ist5_sc4/k02.jpg"
+            },
+            {
+              "id": "k03",
+              "number": 3,
+              "file": "ist5_sc4_k03.png",
+              "image": "panels/ist5_sc4/k03.webp",
+              "thumb": "thumbs/ist5_sc4/k03.jpg"
+            },
+            {
+              "id": "k04",
+              "number": 4,
+              "file": "ist5_sc4_k04.png",
+              "image": "panels/ist5_sc4/k04.webp",
+              "thumb": "thumbs/ist5_sc4/k04.jpg"
+            },
+            {
+              "id": "k05",
+              "number": 5,
+              "file": "ist5_sc4_k05.png",
+              "image": "panels/ist5_sc4/k05.webp",
+              "thumb": "thumbs/ist5_sc4/k05.jpg"
+            },
+            {
+              "id": "k06",
+              "number": 6,
+              "file": "ist5_sc4_k06.png",
+              "image": "panels/ist5_sc4/k06.webp",
+              "thumb": "thumbs/ist5_sc4/k06.jpg"
+            }
+          ],
+          "balloons": {
+            "k01": [
+              {
+                "id": "i",
+                "speaker": "Инспекторката",
+                "text": "Документите\nна лодката.",
+                "box": [
+                  60.0,
+                  100.0,
+                  416.8,
+                  252.3
+                ],
+                "tail": [
+                  304.7,
+                  299.5
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "j",
+                "speaker": "Онзи от джета",
+                "text": "В колата са.\nНа паркинга.",
+                "box": [
+                  600.0,
+                  70.0,
+                  947.1,
+                  222.3
+                ],
+                "tail": [
+                  652.1,
+                  256.6
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k02": [
+              {
+                "id": "i1",
+                "speaker": "Инспекторката",
+                "text": "Наредбата ги иска\nна борда.",
+                "box": [
+                  20.0,
+                  8.0,
+                  491.9,
+                  160.3
+                ],
+                "tail": [
+                  324.0,
+                  207.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "i2"
+              },
+              {
+                "id": "i2",
+                "speaker": "Инспекторката",
+                "text": "Ако не подлежи на\nдруга санкция —",
+                "box": [
+                  505.9,
+                  8.0,
+                  987.0,
+                  160.3
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "i1"
+              },
+              {
+                "id": "i3",
+                "speaker": "Инспекторката",
+                "text": "от четиристотин до\nдве хиляди лева.",
+                "box": [
+                  20.0,
+                  168.0,
+                  515.0,
+                  320.3
+                ],
+                "tail": [
+                  386.0,
+                  355.9
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "j",
+                "speaker": "Онзи от джета",
+                "text": "Пиши.",
+                "box": [
+                  1072.8,
+                  130.0,
+                  1272.0,
+                  226.2
+                ],
+                "tail": [
+                  1028.1,
+                  227.5
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k03": [
+              {
+                "id": "i",
+                "speaker": "Инспекторката",
+                "text": "А кърмата?\nКъде са името\nи пристанището?",
+                "box": [
+                  290.0,
+                  40.0,
+                  734.1,
+                  248.5
+                ],
+                "tail": [
+                  607.8,
+                  291.7
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "j",
+                "speaker": "Онзи от джета",
+                "text": "Остъргах ги\nпреди месец.\nНе съм ги връщал.",
+                "box": [
+                  789.3,
+                  20.0,
+                  1272.0,
+                  228.5
+                ],
+                "tail": [
+                  945.8,
+                  273.6
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k04": [
+              {
+                "id": "i1",
+                "speaker": "Инспекторката",
+                "text": "Това вече е по\nкодекса —",
+                "box": [
+                  40.0,
+                  60.0,
+                  419.2,
+                  212.3
+                ],
+                "tail": [
+                  336.0,
+                  250.7
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true,
+                "join": "i2"
+              },
+              {
+                "id": "i2",
+                "speaker": "Инспекторката",
+                "text": "от двайсет до\nпетстотин лева.",
+                "box": [
+                  433.2,
+                  60.0,
+                  848.3,
+                  212.3
+                ],
+                "tail": null,
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": false,
+                "join": "i1"
+              },
+              {
+                "id": "j",
+                "speaker": "Онзи от джета",
+                "text": "Пиши и това.",
+                "box": [
+                  830.0,
+                  40.0,
+                  1181.2,
+                  136.2
+                ],
+                "tail": [
+                  911.5,
+                  172.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k05": [
+              {
+                "id": "f",
+                "speaker": "Филип",
+                "text": "Пак го пишат.",
+                "box": [
+                  600.0,
+                  60.0,
+                  969.5,
+                  156.2
+                ],
+                "tail": [
+                  711.0,
+                  198.7
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              },
+              {
+                "id": "v",
+                "speaker": "Васил",
+                "text": "Остави го.\nАз още си търся яхта.",
+                "box": [
+                  20.0,
+                  95.0,
+                  574.2,
+                  247.3
+                ],
+                "tail": [
+                  370.1,
+                  293.3
+                ],
+                "fontSize": 50,
+                "kind": "normal",
+                "hasTail": true
+              }
+            ],
+            "k06": []
+          }
+        }
+      ]
     }
   ]
 };
